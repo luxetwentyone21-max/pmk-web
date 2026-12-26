@@ -8,75 +8,64 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: 'unsafe-inline'; script-src 'self' https://cdnjs.cloudflare.com 'unsafe-inline'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; connect-src 'self' https:; frame-ancestors 'self';">
 
-    <title>PT. Pancasona Mitra Kerja — Outsourcing &amp; Recruitment Profesional</title>
-    <meta name="description" content="PT. Pancasona Mitra Kerja adalah perusahaan outsourcing dan recruitment tenaga kerja profesional di Malang, Jawa Timur. Menyediakan Security, OB, Driver, Admin, SPG/SMD, dan pembinaan terpadu.">
+    <title>PT. Pancasona Mitra Kerja — Geek Hunter Tactical Outsourcing</title>
+    <meta name="description" content="PT. Pancasona Mitra Kerja — Outsourcing & Recruitment profesional di Malang, Jawa Timur. Seleksi ketat, pembinaan TNI/POLRI, dan garansi pengganti.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://luxetwentyone21-max.github.io/pmk-web/">
 
-    <!-- Open Graph / Social Sharing -->
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="id_ID">
     <meta property="og:site_name" content="PT. Pancasona Mitra Kerja">
     <meta property="og:url" content="https://luxetwentyone21-max.github.io/pmk-web/">
-    <meta property="og:title" content="PT. Pancasona Mitra Kerja — Outsourcing &amp; Recruitment Profesional">
-    <meta property="og:description" content="Mitra strategis penyedia tenaga kerja profesional, terampil, disiplin, dan berizin resmi di Indonesia. Seleksi ketat, pembinaan TNI/POLRI, dan garansi pengganti.">
+    <meta property="og:title" content="PT. Pancasona Mitra Kerja — Outsourcing & Recruitment Profesional">
+    <meta property="og:description" content="Mitra strategis penyedia tenaga kerja profesional, terampil, disiplin, dan berizin resmi di Indonesia.">
     <meta property="og:image" content="https://luxetwentyone21-max.github.io/pmk-web/logo.png">
     <meta property="og:image:alt" content="Logo Resmi PT. Pancasona Mitra Kerja">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="PT. Pancasona Mitra Kerja — Outsourcing &amp; Recruitment Profesional">
-    <meta name="twitter:description" content="Solusi outsourcing dan recruitment tenaga kerja terpercaya di Malang, Jawa Timur.">
-    <meta name="twitter:image" content="https://luxetwentyone21-max.github.io/pmk-web/logo.png">
 
     <!-- GSAP + ScrollTrigger -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 
     <style>
-        /* ==================== SHOPIFY-INSPIRED EDITORIAL TOKENS ==================== */
+        /* ==================== GEEK HUNTER TOKENS ==================== */
         :root {
-            --ink: #0B1324;
-            --ink-soft: #475569;
-            --navy: #0A1E46;
-            --navy-deep: #040E22;
-            --gold: #C89B3C;
-            --gold-bright: #E5BE67;
-            --gold-tint: #F7F1E1;
-            --paper: #FFFFFF;
-            --canvas: #F6F7F9;
-            --line: rgba(11, 19, 36, 0.10);
-            --emerald: #059669;
-            --emerald-dark: #047857;
-            --r-sm: 10px;
-            --r-md: 16px;
-            --r-lg: 24px;
+            --bg-void: #050811;
+            --bg-panel: #0B1222;
+            --bg-card: #101A30;
+            --bg-elev: #15223D;
+            --ink: #F1F5F9;
+            --ink-muted: #94A3B8;
+            --gold: #E5B95C;
+            --gold-dim: rgba(229, 185, 92, 0.16);
+            --cyan: #38BDF8;
+            --emerald: #10B981;
+            --emerald-dark: #059669;
+            --line: rgba(148, 163, 184, 0.18);
+            --line-gold: rgba(229, 185, 92, 0.36);
+            --r-sm: 8px;
+            --r-md: 14px;
+            --r-lg: 20px;
             --r-pill: 999px;
-            --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+            --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
         }
 
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-        html {
-            scroll-behavior: smooth;
-            width: 100%;
-            max-width: 100%;
-            overflow-x: clip;
-        }
-
+        html { scroll-behavior: smooth; width: 100%; max-width: 100%; overflow-x: clip; }
         body {
-            font-family: var(--font);
-            background: var(--paper);
+            font-family: var(--font-sans);
+            background: var(--bg-void);
             color: var(--ink);
             line-height: 1.6;
-            width: 100%;
-            max-width: 100%;
-            overflow-x: clip;
+            width: 100%; max-width: 100%; overflow-x: clip;
             -webkit-font-smoothing: antialiased;
-            -webkit-user-select: none;
-            user-select: none;
+            -webkit-user-select: none; user-select: none;
+            background-image:
+                linear-gradient(to right, rgba(56, 189, 248, 0.035) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(56, 189, 248, 0.035) 1px, transparent 1px);
+            background-size: 44px 44px;
         }
-
         input, textarea, select { -webkit-user-select: text; user-select: text; }
         img, svg { display: block; max-width: 100%; }
         a { color: inherit; text-decoration: none; }
@@ -88,337 +77,243 @@
         .word-wrap:last-child { margin-right: 0; }
         .word-inner { display: inline-block; will-change: transform, opacity; }
 
-        .container {
-            width: 100%;
-            max-width: 1240px;
-            min-width: 0;
-            margin: 0 auto;
-            padding: 0 18px;
+        .container { width: 100%; max-width: 1220px; min-width: 0; margin: 0 auto; padding: 0 18px; }
+        @media (min-width: 768px) { .container { padding: 0 28px; } }
+
+        section { width: 100%; max-width: 100%; min-width: 0; padding: 72px 0; overflow-x: clip; position: relative; }
+        @media (min-width: 900px) { section { padding: 96px 0; } }
+        .band-alt { background: rgba(11, 18, 34, 0.78); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+        /* HUD Top Telemetry */
+        .hud-bar {
+            background: #03060D;
+            border-bottom: 1px solid var(--line);
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--ink-muted);
+            padding: 8px 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 22px;
         }
-        @media (min-width: 768px) { .container { padding: 0 32px; } }
+        .hud-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--emerald); margin-right: 6px; box-shadow: 0 0 8px var(--emerald); }
+        .hud-accent { color: var(--gold); }
 
-        section {
-            width: 100%;
-            max-width: 100%;
-            min-width: 0;
-            padding: 72px 0;
-            overflow-x: clip;
-        }
-        @media (min-width: 900px) { section { padding: 104px 0; } }
-
-        .bg-canvas { background: var(--canvas); }
-
-        /* Announcement Strip */
-        .topbar {
-            background: var(--navy-deep);
-            color: #E2E8F0;
-            font-size: 12px;
-            padding: 9px 16px;
-            text-align: center;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-        }
-        .topbar strong { color: var(--gold-bright); font-weight: 700; }
-
-        /* Floating Glass Header */
+        /* Header */
         .header {
-            position: sticky;
-            top: 0;
-            z-index: 50;
-            background: rgba(255, 255, 255, 0.86);
+            position: sticky; top: 0; z-index: 50;
+            background: rgba(5, 8, 17, 0.88);
             backdrop-filter: blur(14px);
             border-bottom: 1px solid var(--line);
         }
-        .header-inner {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            height: 72px;
-            gap: 16px;
-            min-width: 0;
-        }
-        .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
-        .brand-logo { width: 40px; height: 40px; object-fit: contain; border-radius: 8px; flex-shrink: 0; }
-        .brand-name { font-size: 14px; font-weight: 800; letter-spacing: -0.01em; color: var(--ink); white-space: nowrap; }
-        .brand-sub { font-size: 10px; font-weight: 700; color: var(--gold); letter-spacing: 0.12em; text-transform: uppercase; }
+        .header-inner { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 14px; min-width: 0; }
+        .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+        .brand-logo { width: 38px; height: 38px; object-fit: contain; border-radius: 8px; border: 1px solid var(--line-gold); padding: 2px; background: #fff; flex-shrink: 0; }
+        .brand-name { font-size: 13.5px; font-weight: 800; letter-spacing: 0.04em; white-space: nowrap; }
+        .brand-sub { font-family: var(--font-mono); font-size: 10px; color: var(--cyan); letter-spacing: 0.12em; text-transform: uppercase; }
 
-        .nav { display: none; align-items: center; gap: 20px; }
-        .nav a { font-size: 13px; font-weight: 600; color: var(--ink-soft); transition: color 0.18s ease; }
-        .nav a:hover { color: var(--ink); }
+        .nav { display: none; align-items: center; gap: 18px; }
+        .nav a { font-size: 12.5px; font-weight: 600; color: var(--ink-muted); transition: color 0.18s ease; }
+        .nav a:hover { color: var(--gold); }
 
         .header-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
         .desktop-only { display: none; }
-        .burger {
-            width: 42px; height: 42px; border-radius: var(--r-pill);
-            border: 1px solid var(--line); display: inline-flex; align-items: center; justify-content: center;
-            color: var(--ink); background: var(--paper);
-        }
-        @media (min-width: 1060px) {
-            .nav { display: flex; }
-            .desktop-only { display: inline-flex; }
-            .burger { display: none; }
-        }
+        .burger { width: 40px; height: 40px; border-radius: var(--r-sm); border: 1px solid var(--line); color: var(--ink); display: inline-flex; align-items: center; justify-content: center; background: var(--bg-panel); }
+        @media (min-width: 1080px) { .nav { display: flex; } .desktop-only { display: inline-flex; } .burger { display: none; } }
 
-        .drawer {
-            display: none;
-            padding: 14px 18px 22px;
-            border-top: 1px solid var(--line);
-            background: var(--paper);
-        }
+        .drawer { display: none; padding: 14px 18px 20px; border-top: 1px solid var(--line); background: var(--bg-panel); }
         .drawer.open { display: block; }
-        .drawer a { display: block; padding: 11px 12px; font-size: 14px; font-weight: 600; border-radius: var(--r-sm); }
-        .drawer a:hover { background: var(--canvas); }
+        .drawer a { display: block; padding: 10px 12px; font-size: 13.5px; font-weight: 600; color: var(--ink); border-radius: var(--r-sm); }
+        .drawer a:hover { background: var(--bg-elev); }
         .drawer .btn { width: 100%; margin-top: 10px; }
 
         /* Buttons */
         .btn {
             display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-            padding: 12px 22px; border-radius: var(--r-pill);
-            font-size: 14px; font-weight: 700; letter-spacing: -0.01em;
-            transition: transform 0.18s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+            padding: 12px 20px; border-radius: var(--r-sm); font-size: 13.5px; font-weight: 700;
+            border: 1px solid transparent; transition: transform 0.18s ease, box-shadow 0.2s ease, background-color 0.2s ease;
             white-space: nowrap;
         }
         .btn:active { transform: scale(0.98); }
-        .btn-dark { background: var(--ink); color: var(--paper); }
-        .btn-dark:hover { background: var(--navy); }
-        .btn-gold { background: var(--gold-bright); color: var(--navy-deep); }
-        .btn-gold:hover { background: var(--gold); color: var(--paper); }
-        .btn-ghost { color: var(--paper); border: 1px solid rgba(255, 255, 255, 0.28); background: rgba(255, 255, 255, 0.06); }
-        .btn-ghost:hover { background: rgba(255, 255, 255, 0.14); }
-        .btn-wa { background: var(--emerald); color: var(--paper); }
-        .btn-wa:hover { background: var(--emerald-dark); }
-        .btn-sm { padding: 9px 16px; font-size: 12.5px; }
+        .btn-gold { background: linear-gradient(135deg, var(--gold), #C59333); color: #060A14; box-shadow: 0 0 24px rgba(229, 185, 92, 0.22); }
+        .btn-gold:hover { box-shadow: 0 0 32px rgba(229, 185, 92, 0.38); }
+        .btn-ghost { color: var(--ink); border-color: var(--line); background: rgba(255, 255, 255, 0.04); }
+        .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+        .btn-wa { background: var(--emerald-dark); color: #fff; }
+        .btn-wa:hover { background: var(--emerald); }
+        .btn-sm { padding: 8px 14px; font-size: 12px; }
 
-        /* Hero Editorial */
-        .hero {
-            background: radial-gradient(circle at 80% 18%, rgba(229, 190, 103, 0.18), transparent 45%),
-                        linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 100%);
-            color: var(--paper);
-            padding: 68px 0 84px;
-        }
-        .hero-grid { display: grid; grid-template-columns: 1fr; gap: 40px; align-items: center; min-width: 0; }
-        @media (min-width: 980px) { .hero-grid { grid-template-columns: 1.25fr 0.75fr; gap: 56px; } }
+        /* Hero */
+        .hero { padding: 62px 0 80px; }
+        .hero-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; min-width: 0; }
+        @media (min-width: 980px) { .hero-grid { grid-template-columns: 1.25fr 0.75fr; gap: 48px; } }
 
-        .kicker {
+        .tag-code {
             display: inline-flex; align-items: center; gap: 8px;
-            font-size: 11px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;
-            color: var(--gold-bright); margin-bottom: 16px;
+            font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--cyan); background: rgba(56, 189, 248, 0.09); border: 1px solid rgba(56, 189, 248, 0.28);
+            padding: 6px 12px; border-radius: var(--r-sm); margin-bottom: 18px;
         }
-        .hero h1 {
-            font-size: clamp(34px, 5.6vw, 60px);
-            font-weight: 800; line-height: 1.06; letter-spacing: -0.03em;
-            margin-bottom: 20px; overflow-wrap: break-word;
-        }
-        .hero p { font-size: 16px; color: #CBD5E1; max-width: 580px; margin-bottom: 30px; }
+        .hero h1 { font-size: clamp(32px, 5.4vw, 56px); font-weight: 800; line-height: 1.07; letter-spacing: -0.025em; margin-bottom: 18px; }
+        .hero h1 .accent { color: var(--gold); }
+        .hero p { font-size: 15.5px; color: var(--ink-muted); max-width: 580px; margin-bottom: 28px; }
         .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
 
-        .hero-panel {
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.14);
-            border-radius: var(--r-lg);
-            padding: 30px 24px;
-            text-align: center;
-            min-width: 0;
+        .dossier {
+            background: linear-gradient(180deg, rgba(16, 26, 48, 0.96), rgba(9, 15, 29, 0.98));
+            border: 1px solid var(--line-gold); border-radius: var(--r-lg);
+            padding: 26px 22px; position: relative; overflow: hidden; min-width: 0;
         }
-        .hero-logo-box {
-            width: 116px; height: 116px; margin: 0 auto 16px;
-            background: var(--paper); border-radius: 24px; padding: 12px;
-            display: flex; align-items: center; justify-content: center;
+        .dossier::before {
+            content: "HUNTER // DOSSIER"; position: absolute; top: 12px; right: 14px;
+            font-family: var(--font-mono); font-size: 10px; color: var(--gold); opacity: 0.75;
         }
-        .hero-logo-box img { width: 100%; height: 100%; object-fit: contain; }
-        .hero-panel h2 { font-size: 19px; font-weight: 800; margin-bottom: 4px; }
-        .hero-panel .meta { font-size: 12.5px; color: #94A3B8; margin-bottom: 18px; }
-        .hero-perks {
-            list-style: none; text-align: left; display: grid; gap: 10px;
-            border-top: 1px solid rgba(255, 255, 255, 0.12); padding-top: 18px;
-            font-size: 13px; color: #E2E8F0;
-        }
-        .hero-perks li { display: flex; gap: 9px; align-items: flex-start; }
-        .tick { color: var(--gold-bright); font-weight: 800; flex-shrink: 0; }
-        .tick-dark { color: var(--emerald); font-weight: 800; flex-shrink: 0; }
+        .dossier-logo { width: 104px; height: 104px; margin: 4px auto 14px; background: #fff; border-radius: 18px; padding: 10px; display: flex; align-items: center; justify-content: center; }
+        .dossier-logo img { width: 100%; height: 100%; object-fit: contain; }
+        .dossier h2 { text-align: center; font-size: 18px; font-weight: 800; }
+        .dossier .loc { text-align: center; font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-muted); margin: 4px 0 18px; }
+        .dossier-list { list-style: none; display: grid; gap: 10px; border-top: 1px solid var(--line); padding-top: 16px; font-size: 13px; color: #CBD5E1; }
+        .dossier-list li { display: flex; gap: 9px; align-items: flex-start; }
+        .glyph { color: var(--gold); font-family: var(--font-mono); font-weight: 700; flex-shrink: 0; }
 
-        /* Section Headings */
-        .sec-head { max-width: 720px; margin: 0 auto 48px; text-align: center; }
-        .sec-kicker {
-            display: inline-block; font-size: 11px; font-weight: 800;
-            letter-spacing: 0.14em; text-transform: uppercase;
-            color: var(--gold); background: var(--gold-tint);
-            padding: 6px 14px; border-radius: var(--r-pill); margin-bottom: 12px;
-        }
-        .sec-title {
-            font-size: clamp(26px, 4vw, 42px); font-weight: 800;
-            letter-spacing: -0.025em; line-height: 1.12; color: var(--ink); margin-bottom: 12px;
-        }
-        .sec-sub { font-size: 15.5px; color: var(--ink-soft); }
+        /* Section Head */
+        .sec-head { max-width: 720px; margin: 0 auto 46px; text-align: center; }
+        .sec-code { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; display: block; }
+        .sec-title { font-size: clamp(25px, 3.8vw, 40px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 10px; }
+        .sec-sub { font-size: 15px; color: var(--ink-muted); }
 
-        /* Grids & Cards */
-        .surface-card {
-            background: var(--paper); border: 1px solid var(--line);
-            border-radius: var(--r-md); padding: 26px; min-width: 0; overflow-wrap: break-word;
-        }
-        .about-grid { display: grid; grid-template-columns: 1fr; gap: 24px; min-width: 0; }
+        /* Cards & Grids */
+        .panel-card { background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--r-md); padding: 24px; min-width: 0; overflow-wrap: break-word; }
+        .about-grid { display: grid; grid-template-columns: 1fr; gap: 20px; min-width: 0; }
         @media (min-width: 960px) { .about-grid { grid-template-columns: 1.15fr 0.85fr; align-items: start; } }
+        .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 20px; }
+        .metric { background: var(--bg-panel); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 14px 10px; text-align: center; }
+        .metric strong { display: block; font-family: var(--font-mono); font-size: 20px; color: var(--gold); }
+        .metric span { font-size: 11.5px; color: var(--ink-muted); }
 
-        .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 22px; }
-        .metric { background: var(--canvas); border-radius: var(--r-sm); padding: 16px 12px; text-align: center; }
-        .metric strong { display: block; font-size: 22px; font-weight: 800; color: var(--navy); }
-        .metric span { font-size: 11.5px; color: var(--ink-soft); font-weight: 600; }
+        .vision-box { background: linear-gradient(135deg, rgba(229, 185, 92, 0.12), rgba(56, 189, 248, 0.08)); border: 1px solid var(--line-gold); border-radius: var(--r-md); padding: 22px; margin-bottom: 14px; }
+        .vision-box h3 { color: var(--gold); font-size: 15px; margin-bottom: 6px; }
+        .list-hud { list-style: none; display: grid; gap: 9px; font-size: 13.5px; color: #CBD5E1; }
+        .list-hud li { display: flex; gap: 9px; align-items: flex-start; }
 
-        .vision-box { background: var(--navy); color: var(--paper); border-radius: var(--r-md); padding: 24px; margin-bottom: 16px; }
-        .vision-box h3 { color: var(--gold-bright); font-size: 16px; margin-bottom: 8px; }
-        .list-clean { list-style: none; display: grid; gap: 10px; font-size: 14px; color: var(--ink-soft); }
-        .list-clean li { display: flex; gap: 9px; align-items: flex-start; }
+        /* Comparison Matrix */
+        .matrix-wrap { background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; }
+        .matrix-scroll { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        .matrix-table { width: 100%; min-width: 600px; border-collapse: collapse; text-align: left; }
+        .matrix-table th, .matrix-table td { padding: 15px 18px; border-bottom: 1px solid var(--line); font-size: 13.5px; }
+        .matrix-table th { background: var(--bg-panel); font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-muted); }
+        .matrix-table th.col-pmk, .matrix-table td.col-pmk { background: var(--gold-dim); color: var(--gold); font-weight: 700; }
+        .matrix-table tr:last-child td { border-bottom: none; }
 
-        /* Why Choose Us / Comparison (Shopify Guarantee) */
-        .compare-wrap {
-            background: var(--paper); border: 1px solid var(--line);
-            border-radius: var(--r-lg); overflow: hidden; min-width: 0;
-        }
-        .compare-table-scroll { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-        .compare-table { width: 100%; min-width: 620px; border-collapse: collapse; text-align: left; }
-        .compare-table th, .compare-table td { padding: 16px 20px; border-bottom: 1px solid var(--line); font-size: 14px; }
-        .compare-table th { background: var(--canvas); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); font-weight: 800; }
-        .compare-table th.col-pmk, .compare-table td.col-pmk { background: var(--gold-tint); color: var(--navy); font-weight: 700; }
-        .compare-table tr:last-child td { border-bottom: none; }
-
-        .guarantees { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 22px; min-width: 0; }
+        .guarantees { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 18px; }
         @media (min-width: 768px) { .guarantees { grid-template-columns: repeat(3, 1fr); } }
-        .g-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-md); padding: 22px; }
-        .g-num { font-size: 11px; font-weight: 800; letter-spacing: 0.12em; color: var(--gold); text-transform: uppercase; margin-bottom: 6px; }
-        .g-card h3 { font-size: 16px; font-weight: 800; color: var(--ink); margin-bottom: 6px; }
-        .g-card p { font-size: 13.5px; color: var(--ink-soft); }
+        .g-card { background: var(--bg-card); border: 1px solid var(--line); border-top: 2px solid var(--cyan); border-radius: var(--r-md); padding: 20px; }
+        .g-card .code { font-family: var(--font-mono); font-size: 11px; color: var(--cyan); margin-bottom: 6px; }
+        .g-card h3 { font-size: 15.5px; font-weight: 800; margin-bottom: 6px; }
+        .g-card p { font-size: 13px; color: var(--ink-muted); }
 
-        /* Filter Bar */
-        .pills {
-            display: flex; flex-wrap: nowrap; gap: 8px;
-            width: 100%; max-width: 100%; min-width: 0;
-            overflow-x: auto; padding-bottom: 8px; margin-bottom: 28px;
-            -webkit-overflow-scrolling: touch;
-        }
-        .pill {
-            flex: 0 0 auto; padding: 10px 18px; border-radius: var(--r-pill);
-            font-size: 13px; font-weight: 700; border: 1px solid var(--line);
-            background: var(--paper); color: var(--ink-soft); white-space: nowrap;
-        }
-        .pill.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+        /* Filter Pills */
+        .pills { display: flex; flex-wrap: nowrap; gap: 8px; width: 100%; max-width: 100%; min-width: 0; overflow-x: auto; padding-bottom: 8px; margin-bottom: 24px; -webkit-overflow-scrolling: touch; }
+        .pill { flex: 0 0 auto; padding: 9px 16px; border-radius: var(--r-sm); font-family: var(--font-mono); font-size: 12px; border: 1px solid var(--line); background: var(--bg-card); color: var(--ink-muted); white-space: nowrap; }
+        .pill.active { background: var(--gold); color: #060A14; border-color: var(--gold); font-weight: 700; }
 
-        /* Catalog Cards */
-        .catalog-grid { display: grid; grid-template-columns: 1fr; gap: 16px; min-width: 0; }
-        @media (min-width: 640px) { .catalog-grid { grid-template-columns: repeat(2, 1fr); } }
-        @media (min-width: 1060px) { .catalog-grid { grid-template-columns: repeat(3, 1fr); } }
+        /* Role / Catalog Grid */
+        .role-grid { display: grid; grid-template-columns: 1fr; gap: 14px; min-width: 0; }
+        @media (min-width: 640px) { .role-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1060px) { .role-grid { grid-template-columns: repeat(3, 1fr); } }
+        .role-card { background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--r-md); padding: 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; min-width: 0; transition: transform 0.2s ease, border-color 0.2s ease; }
+        .role-card:hover { transform: translateY(-3px); border-color: var(--line-gold); }
+        .role-card.hidden, .look-card.hidden { display: none; }
+        .rank { align-self: flex-start; font-family: var(--font-mono); font-size: 10.5px; color: var(--gold); background: var(--gold-dim); border: 1px solid var(--line-gold); padding: 3px 9px; border-radius: var(--r-sm); }
+        .role-card h3 { font-size: 16.5px; font-weight: 800; margin-bottom: 4px; }
+        .role-card p { font-size: 13px; color: var(--ink-muted); }
+        .role-cta { font-family: var(--font-mono); font-size: 12px; color: var(--cyan); }
 
-        .product-card {
-            background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-md);
-            padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
-            min-width: 0; transition: transform 0.22s ease, border-color 0.22s ease;
-        }
-        .product-card:hover { transform: translateY(-4px); border-color: rgba(200, 155, 60, 0.55); }
-        .product-card.hidden, .look-card.hidden { display: none; }
-        .badge {
-            align-self: flex-start; font-size: 10.5px; font-weight: 800; letter-spacing: 0.08em;
-            text-transform: uppercase; background: var(--gold-tint); color: var(--navy);
-            padding: 4px 10px; border-radius: var(--r-pill);
-        }
-        .product-card h3 { font-size: 17px; font-weight: 800; color: var(--ink); margin-bottom: 4px; }
-        .product-card p { font-size: 13.5px; color: var(--ink-soft); }
-        .product-link { font-size: 12.5px; font-weight: 700; color: var(--navy); display: inline-flex; align-items: center; gap: 6px; }
-
-        /* Lookbook Gallery */
-        .lookbook-grid { display: grid; grid-template-columns: 1fr; gap: 18px; min-width: 0; }
-        @media (min-width: 640px) { .lookbook-grid { grid-template-columns: repeat(2, 1fr); } }
-        @media (min-width: 1060px) { .lookbook-grid { grid-template-columns: repeat(3, 1fr); } }
-
-        .look-card {
-            width: 100%; min-width: 0; text-align: left;
-            background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-md);
-            overflow: hidden; transition: transform 0.24s ease;
-        }
-        .look-card:hover { transform: translateY(-4px); }
-        .look-media { width: 100%; aspect-ratio: 16 / 10; background: var(--navy-deep); overflow: hidden; }
-        .look-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s ease; }
-        .look-card:hover .look-media img { transform: scale(1.04); }
-        .look-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: var(--gold-bright); font-size: 12px; font-weight: 700; padding: 16px; }
-        .look-body { padding: 15px 18px; }
-        .look-body h3 { font-size: 15px; font-weight: 800; color: var(--ink); }
-        .look-body span { font-size: 12px; color: var(--ink-soft); }
+        /* Gallery */
+        .look-grid { display: grid; grid-template-columns: 1fr; gap: 16px; min-width: 0; }
+        @media (min-width: 640px) { .look-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1060px) { .look-grid { grid-template-columns: repeat(3, 1fr); } }
+        .look-card { width: 100%; min-width: 0; text-align: left; background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; transition: transform 0.22s ease, border-color 0.22s ease; }
+        .look-card:hover { transform: translateY(-3px); border-color: var(--line-gold); }
+        .look-thumb { width: 100%; aspect-ratio: 16 / 10; background: #03060D; overflow: hidden; }
+        .look-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+        .look-card:hover .look-thumb img { transform: scale(1.05); }
+        .look-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11.5px; color: var(--gold); padding: 16px; }
+        .look-meta { padding: 14px 16px; }
+        .look-meta h3 { font-size: 14.5px; font-weight: 800; }
+        .look-meta span { font-family: var(--font-mono); font-size: 11px; color: var(--ink-muted); }
 
         /* Lightbox */
-        .lightbox { position: fixed; inset: 0; z-index: 90; background: rgba(4, 14, 34, 0.9); display: none; align-items: center; justify-content: center; padding: 20px; }
+        .lightbox { position: fixed; inset: 0; z-index: 90; background: rgba(3, 6, 13, 0.92); display: none; align-items: center; justify-content: center; padding: 20px; }
         .lightbox.open { display: flex; }
-        .lightbox-inner { position: relative; width: 100%; max-width: 840px; background: var(--navy-deep); border-radius: var(--r-md); overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.16); }
-        .lightbox-inner img { width: 100%; max-height: 72vh; object-fit: contain; background: #020713; }
-        .lightbox-bar { padding: 14px 18px; color: var(--paper); font-weight: 700; }
-        .lightbox-x { position: absolute; top: 12px; right: 12px; width: 38px; height: 38px; border-radius: var(--r-pill); background: rgba(0, 0, 0, 0.65); color: var(--paper); font-size: 20px; }
+        .lightbox-box { position: relative; width: 100%; max-width: 840px; background: var(--bg-panel); border: 1px solid var(--line-gold); border-radius: var(--r-md); overflow: hidden; }
+        .lightbox-box img { width: 100%; max-height: 72vh; object-fit: contain; background: #020409; }
+        .lightbox-bar { padding: 13px 18px; font-weight: 700; }
+        .lightbox-x { position: absolute; top: 12px; right: 12px; width: 36px; height: 36px; border-radius: var(--r-sm); background: rgba(0,0,0,0.7); color: #fff; font-size: 19px; }
 
         /* Tabs, Legal, Org, Contact */
-        .tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 26px; }
-        .tab { padding: 10px 18px; border-radius: var(--r-pill); font-size: 13px; font-weight: 700; border: 1px solid var(--line); background: var(--canvas); color: var(--ink-soft); }
-        .tab.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+        .tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 24px; }
+        .tab { padding: 9px 16px; border-radius: var(--r-sm); font-family: var(--font-mono); font-size: 12px; border: 1px solid var(--line); background: var(--bg-card); color: var(--ink-muted); }
+        .tab.active { background: var(--gold); color: #060A14; border-color: var(--gold); font-weight: 700; }
         .panel { display: none; }
         .panel.active { display: block; }
-        .two-col { display: grid; grid-template-columns: 1fr; gap: 18px; min-width: 0; }
+        .two-col { display: grid; grid-template-columns: 1fr; gap: 16px; }
         @media (min-width: 768px) { .two-col { grid-template-columns: repeat(2, 1fr); } }
 
-        .legal-grid { display: grid; grid-template-columns: 1fr; gap: 20px; min-width: 0; }
+        .legal-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
         @media (min-width: 960px) { .legal-grid { grid-template-columns: 1fr 1.15fr; align-items: start; } }
         .meta-row { padding: 11px 0; border-bottom: 1px solid var(--line); }
         .meta-row:last-child { border-bottom: none; }
-        .meta-row small { display: block; font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
-        .meta-row strong { font-size: 14px; color: var(--ink); word-break: break-word; }
+        .meta-row small { display: block; font-family: var(--font-mono); font-size: 10.5px; color: var(--ink-muted); text-transform: uppercase; }
+        .meta-row strong { font-size: 14px; word-break: break-word; }
 
-        .acc-item { border: 1px solid var(--line); border-radius: var(--r-md); background: var(--paper); margin-bottom: 10px; overflow: hidden; }
-        .acc-btn { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 20px; text-align: left; font-size: 14px; font-weight: 700; color: var(--ink); }
-        .acc-body { display: none; padding: 0 20px 16px; font-size: 13.5px; color: var(--ink-soft); }
+        .acc-item { border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--bg-card); margin-bottom: 10px; overflow: hidden; }
+        .acc-btn { width: 100%; display: flex; justify-content: space-between; gap: 12px; padding: 15px 18px; text-align: left; font-size: 13.5px; font-weight: 700; color: var(--ink); }
+        .acc-body { display: none; padding: 0 18px 15px; font-size: 13px; color: var(--ink-muted); }
         .acc-item.open .acc-body { display: block; }
 
-        .ceo-banner { max-width: 360px; margin: 0 auto 22px; text-align: center; background: var(--navy-deep); color: var(--paper); border: 1px solid var(--gold-bright); border-radius: var(--r-md); padding: 22px; }
-        .ceo-banner small { color: var(--gold-bright); font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
-        .ceo-banner strong { display: block; font-size: 19px; margin-top: 4px; }
+        .ceo-box { max-width: 360px; margin: 0 auto 20px; text-align: center; background: var(--bg-card); border: 1px solid var(--line-gold); border-radius: var(--r-md); padding: 20px; }
+        .ceo-box small { font-family: var(--font-mono); font-size: 11px; color: var(--gold); letter-spacing: 0.12em; text-transform: uppercase; }
+        .ceo-box strong { display: block; font-size: 18px; margin-top: 4px; }
 
-        .org-grid { display: grid; grid-template-columns: 1fr; gap: 14px; min-width: 0; }
+        .org-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
         @media (min-width: 640px) { .org-grid { grid-template-columns: repeat(2, 1fr); } }
         @media (min-width: 1060px) { .org-grid { grid-template-columns: repeat(3, 1fr); } }
-        .org-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-md); padding: 20px; text-align: center; }
-        .avatar { width: 46px; height: 46px; margin: 0 auto 10px; border-radius: var(--r-pill); background: var(--gold-tint); color: var(--navy); font-weight: 800; font-size: 14px; display: flex; align-items: center; justify-content: center; }
-        .org-card small { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); }
-        .org-card strong { display: block; font-size: 15px; color: var(--ink); margin-top: 2px; }
+        .org-card { background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--r-md); padding: 18px; text-align: center; }
+        .avatar { width: 44px; height: 44px; margin: 0 auto 10px; border-radius: var(--r-sm); background: var(--gold-dim); border: 1px solid var(--line-gold); color: var(--gold); font-family: var(--font-mono); font-weight: 700; display: flex; align-items: center; justify-content: center; }
+        .org-card small { font-family: var(--font-mono); font-size: 10.5px; color: var(--cyan); text-transform: uppercase; }
+        .org-card strong { display: block; font-size: 14.5px; margin-top: 3px; }
 
-        .contact-grid { display: grid; grid-template-columns: 1fr; gap: 22px; min-width: 0; }
+        .contact-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
         @media (min-width: 960px) { .contact-grid { grid-template-columns: 0.95fr 1.05fr; } }
-        .field { margin-bottom: 14px; }
-        .field label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 6px; color: var(--ink); }
-        .input { width: 100%; padding: 12px 14px; border-radius: var(--r-sm); border: 1px solid var(--line); font-size: 14px; background: var(--paper); color: var(--ink); outline: none; }
-        .input:focus { border-color: var(--navy); }
+        .field { margin-bottom: 13px; }
+        .field label { display: block; font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-muted); margin-bottom: 5px; }
+        .input { width: 100%; padding: 11px 13px; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--bg-panel); color: var(--ink); font-size: 14px; outline: none; }
+        .input:focus { border-color: var(--gold); }
 
-        .footer { background: var(--navy-deep); color: #94A3B8; padding: 54px 0 30px; }
-        .footer-grid { display: grid; grid-template-columns: 1fr; gap: 28px; padding-bottom: 28px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        .footer { background: #03060D; border-top: 1px solid var(--line); color: var(--ink-muted); padding: 48px 0 28px; }
+        .footer-grid { display: grid; grid-template-columns: 1fr; gap: 26px; padding-bottom: 26px; border-bottom: 1px solid var(--line); }
         @media (min-width: 768px) { .footer-grid { grid-template-columns: 1.4fr 0.8fr 1fr; } }
-        .footer h4 { color: var(--paper); font-size: 13.5px; margin-bottom: 12px; }
-        .footer ul { list-style: none; display: grid; gap: 8px; font-size: 13px; }
-        .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding-top: 20px; font-size: 12px; }
+        .footer h4 { color: var(--ink); font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; margin-bottom: 10px; }
+        .footer ul { list-style: none; display: grid; gap: 7px; font-size: 13px; }
+        .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding-top: 18px; font-family: var(--font-mono); font-size: 11.5px; }
 
-        .wa-float {
-            position: fixed; right: 18px; bottom: 18px; z-index: 55;
-            display: inline-flex; align-items: center; gap: 9px;
-            background: var(--emerald); color: var(--paper); padding: 13px 18px;
-            border-radius: var(--r-pill); font-size: 13.5px; font-weight: 700;
-            box-shadow: 0 14px 30px rgba(4, 120, 87, 0.35);
-        }
+        .wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 55; display: inline-flex; align-items: center; gap: 9px; background: var(--emerald-dark); color: #fff; padding: 12px 16px; border-radius: var(--r-pill); font-size: 13px; font-weight: 700; box-shadow: 0 10px 26px rgba(5, 150, 105, 0.35); }
         .wa-label { display: none; }
         @media (min-width: 640px) { .wa-label { display: inline; } }
 
-        .toast {
-            position: fixed; left: 50%; bottom: 84px; transform: translateX(-50%); z-index: 70;
-            width: calc(100% - 32px); max-width: 440px; background: var(--navy-deep); color: var(--paper);
-            border: 1px solid var(--gold-bright); border-radius: var(--r-md); padding: 14px 16px; display: none;
-        }
+        .toast { position: fixed; left: 50%; bottom: 82px; transform: translateX(-50%); z-index: 70; width: calc(100% - 32px); max-width: 440px; background: var(--bg-panel); color: var(--ink); border: 1px solid var(--gold); border-radius: var(--r-md); padding: 14px 16px; display: none; }
         .toast.show { display: block; }
         .toast-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
     </style>
 </head>
 <body>
 
-    <div class="topbar">
-        Mitra Resmi Outsourcing &amp; Recruitment &bull; <strong>PT. Pancasona Mitra Kerja</strong> &bull; WA Admin: <strong>+62 813-9171-191</strong>
+    <div class="hud-bar">
+        <span><span class="hud-dot"></span>SYS // ONLINE</span>
+        <span>UNIT: <strong class="hud-accent">PT. PANCASONA MITRA KERJA</strong></span>
+        <span>DISPATCH WA: <strong class="hud-accent">+62 813-9171-191</strong></span>
     </div>
 
     <header class="header">
@@ -427,15 +322,15 @@
                 <img src="logo.png" alt="Logo PT. Pancasona Mitra Kerja" class="brand-logo" onerror="this.style.display='none';">
                 <span>
                     <span class="brand-name">PT. PANCASONA</span><br>
-                    <span class="brand-sub">Mitra Kerja</span>
+                    <span class="brand-sub">Hunter Ops // PMK</span>
                 </span>
             </a>
 
             <nav class="nav" aria-label="Navigasi Utama">
-                <a href="#tentang">Tentang</a>
-                <a href="#keunggulan">Keunggulan</a>
-                <a href="#layanan">Layanan</a>
-                <a href="#galeri">Galeri</a>
+                <a href="#tentang">Profil</a>
+                <a href="#keunggulan">Matriks</a>
+                <a href="#layanan">Roster</a>
+                <a href="#galeri">Field Log</a>
                 <a href="#standar">Standar</a>
                 <a href="#legalitas">Legalitas</a>
                 <a href="#struktur">Struktur</a>
@@ -443,19 +338,17 @@
             </nav>
 
             <div class="header-actions">
-                <a href="https://wa.me/628139171191" target="_blank" rel="noopener noreferrer" data-wa-link="true" data-wa-message="Halo Admin PT. Pancasona Mitra Kerja, saya ingin konsultasi gratis mengenai layanan outsourcing & recruitment." class="btn btn-dark btn-sm desktop-only">
-                    Konsultasi Gratis
-                </a>
+                <a href="https://wa.me/628139171191" target="_blank" rel="noopener noreferrer" data-wa-link="true" data-wa-message="Halo Admin PT. Pancasona Mitra Kerja, saya ingin konsultasi gratis mengenai layanan outsourcing & recruitment." class="btn btn-gold btn-sm desktop-only">Briefing WA</a>
                 <button type="button" class="burger" id="burger" aria-label="Buka Menu">
                     <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
                 </button>
             </div>
         </div>
         <div class="drawer" id="drawer">
-            <a href="#tentang">Tentang Kami</a>
-            <a href="#keunggulan">Kenapa Memilih Kami</a>
-            <a href="#layanan">Layanan</a>
-            <a href="#galeri">Galeri Aktivitas</a>
+            <a href="#tentang">Profil Perusahaan</a>
+            <a href="#keunggulan">Matriks Keunggulan</a>
+            <a href="#layanan">Roster Layanan</a>
+            <a href="#galeri">Field Log / Galeri</a>
             <a href="#standar">Standar &amp; Pembinaan</a>
             <a href="#legalitas">Legalitas</a>
             <a href="#struktur">Struktur Organisasi</a>
@@ -467,60 +360,59 @@
     <section id="beranda" class="hero">
         <div class="container hero-grid">
             <div>
-                <div class="kicker">Outsourcing &amp; Recruitment Editorial</div>
-                <h1 class="split-words">Tenaga kerja siap pakai, berstandar industri.</h1>
-                <p>Solusi penyediaan, seleksi, dan pembinaan SDM terpadu untuk perusahaan, instansi, dan pelaku usaha di Indonesia—dengan garansi pengganti dan dukungan penuh.</p>
+                <div class="tag-code">Tactical Workforce // Recruitment &amp; Outsourcing</div>
+                <h1 class="split-words">Rekrutmen presisi, <span class="accent">disiplin</span> siap tempur.</h1>
+                <p>Penyediaan, seleksi, dan pembinaan SDM terpadu untuk perusahaan dan instansi di Indonesia—dengan pengawasan lapangan, pembinaan TNI/POLRI, dan garansi pengganti.</p>
                 <div class="hero-cta">
-                    <a href="#layanan" class="btn btn-gold">Lihat Katalog Layanan</a>
-                    <a href="https://wa.me/628139171191" target="_blank" rel="noopener noreferrer" data-wa-link="true" data-wa-message="Halo Admin PT. Pancasona Mitra Kerja, saya ingin menghubungi tim untuk konsultasi layanan outsourcing & recruitment." class="btn btn-ghost">Hubungi Admin</a>
+                    <a href="#layanan" class="btn btn-gold">Buka Roster Layanan</a>
+                    <a href="https://wa.me/628139171191" target="_blank" rel="noopener noreferrer" data-wa-link="true" data-wa-message="Halo Admin PT. Pancasona Mitra Kerja, saya ingin menghubungi tim untuk konsultasi layanan outsourcing & recruitment." class="btn btn-ghost">Hubungi Dispatch</a>
                 </div>
             </div>
 
-            <div class="hero-panel reveal-el">
-                <div class="hero-logo-box"><img src="logo.png" alt="Logo Resmi PT. Pancasona Mitra Kerja" onerror="this.style.display='none';"></div>
-                <span class="badge">Berizin Resmi</span>
+            <div class="dossier reveal-el">
+                <div class="dossier-logo"><img src="logo.png" alt="Logo Resmi PT. Pancasona Mitra Kerja" onerror="this.style.display='none';"></div>
                 <h2>PT. Pancasona Mitra Kerja</h2>
-                <div class="meta">Malang, Jawa Timur &bull; Indonesia</div>
-                <ul class="hero-perks">
-                    <li><span class="tick">&#10003;</span>Seleksi ketat &amp; asesmen terstruktur untuk setiap kandidat.</li>
-                    <li><span class="tick">&#10003;</span>Pembinaan rutin &amp; khusus bersama anggota TNI / POLRI.</li>
-                    <li><span class="tick">&#10003;</span>Garansi tenaga pengganti tanpa biaya tambahan.</li>
+                <div class="loc">MALANG, JAWA TIMUR // ID</div>
+                <ul class="dossier-list">
+                    <li><span class="glyph">[01]</span>Seleksi ketat &amp; asesmen terstruktur untuk setiap kandidat.</li>
+                    <li><span class="glyph">[02]</span>Pembinaan rutin &amp; khusus bersama anggota TNI / POLRI.</li>
+                    <li><span class="glyph">[03]</span>Garansi tenaga pengganti tanpa biaya tambahan.</li>
                 </ul>
             </div>
         </div>
     </section>
 
-    <section id="tentang" class="bg-canvas">
+    <section id="tentang" class="band-alt">
         <div class="container">
             <div class="sec-head">
-                <span class="sec-kicker">Profil Perusahaan</span>
-                <h2 class="sec-title split-words">Dibangun untuk skala dan ketertiban.</h2>
-                <p class="sec-sub">Pengelolaan tenaga kerja profesional dengan izin resmi dan tata kelola yang transparan.</p>
+                <span class="sec-code">// 01. Company Dossier</span>
+                <h2 class="sec-title split-words">Tentang PT. Pancasona Mitra Kerja</h2>
+                <p class="sec-sub">Mitra strategis antar kerja berizin resmi dengan tata kelola terukur.</p>
             </div>
             <div class="about-grid">
-                <div class="surface-card reveal-el">
-                    <h3 style="font-size:19px; font-weight:800; margin-bottom:10px;">Solusi SDM Terintegrasi</h3>
-                    <p style="font-size:14.5px; color:var(--ink-soft); margin-bottom:12px;"><strong>PT. Pancasona Mitra Kerja</strong> bergerak di bidang outsourcing dan recruitment tenaga kerja profesional dengan komitmen seleksi ketat, pembinaan disiplin, dan kemitraan jangka panjang.</p>
-                    <p style="font-size:14.5px; color:var(--ink-soft);">Dilengkapi legalitas resmi untuk melaksanakan kegiatan antar kerja sesuai ketentuan ketenagakerjaan di Indonesia.</p>
+                <div class="panel-card reveal-el">
+                    <h3 style="font-size:18px; font-weight:800; margin-bottom:10px; color:var(--gold);">Solusi SDM Terintegrasi</h3>
+                    <p style="font-size:14px; color:var(--ink-muted); margin-bottom:10px;"><strong>PT. Pancasona Mitra Kerja</strong> bergerak di bidang outsourcing dan recruitment tenaga kerja profesional dengan fokus pada ketepatan penempatan, integritas, dan keberlanjutan operasional klien.</p>
+                    <p style="font-size:14px; color:var(--ink-muted);">Dilengkapi izin resmi Departemen Ketenagakerjaan untuk melaksanakan kegiatan antar kerja di Indonesia.</p>
                     <div class="metrics">
-                        <div class="metric"><strong>12+</strong><span>Layanan</span></div>
-                        <div class="metric"><strong>100%</strong><span>Regulasi</span></div>
-                        <div class="metric"><strong>24/7</strong><span>Dukungan</span></div>
+                        <div class="metric"><strong>12+</strong><span>Kelas Posisi</span></div>
+                        <div class="metric"><strong>100%</strong><span>Berizin</span></div>
+                        <div class="metric"><strong>24/7</strong><span>Support</span></div>
                     </div>
                 </div>
                 <div>
                     <div class="vision-box reveal-el">
-                        <h3>Visi Perusahaan</h3>
-                        <p style="font-size:14px; color:#E2E8F0;">Menjadi perusahaan Outsourcing dan Recruitment terpercaya yang memberikan solusi tenaga kerja profesional bagi dunia usaha di Indonesia.</p>
+                        <h3>Visi Operasional</h3>
+                        <p style="font-size:13.5px; color:#E2E8F0;">Menjadi perusahaan Outsourcing dan Recruitment terpercaya yang memberikan solusi tenaga kerja profesional bagi dunia usaha di Indonesia.</p>
                     </div>
-                    <div class="surface-card reveal-el">
-                        <h3 style="font-size:17px; font-weight:800; margin-bottom:10px;">Misi Perusahaan</h3>
-                        <ul class="list-clean">
-                            <li><span class="tick-dark">&#10003;</span>Menyediakan tenaga kerja yang kompeten dan berkualitas.</li>
-                            <li><span class="tick-dark">&#10003;</span>Memberikan layanan rekrutmen yang cepat dan tepat.</li>
-                            <li><span class="tick-dark">&#10003;</span>Menjalin kemitraan profesional dengan perusahaan klien.</li>
-                            <li><span class="tick-dark">&#10003;</span>Mengedepankan integritas dan tanggung jawab dalam pelayanan.</li>
-                            <li><span class="tick-dark">&#10003;</span>Mendukung pertumbuhan bisnis klien melalui SDM unggul.</li>
+                    <div class="panel-card reveal-el">
+                        <h3 style="font-size:16px; font-weight:800; margin-bottom:10px;">Misi Utama</h3>
+                        <ul class="list-hud">
+                            <li><span class="glyph">&#9656;</span>Menyediakan tenaga kerja yang kompeten dan berkualitas.</li>
+                            <li><span class="glyph">&#9656;</span>Memberikan layanan rekrutmen yang cepat dan tepat.</li>
+                            <li><span class="glyph">&#9656;</span>Menjalin kemitraan profesional dengan perusahaan klien.</li>
+                            <li><span class="glyph">&#9656;</span>Mengedepankan integritas dan tanggung jawab dalam pelayanan.</li>
+                            <li><span class="glyph">&#9656;</span>Mendukung pertumbuhan bisnis klien melalui SDM unggul.</li>
                         </ul>
                     </div>
                 </div>
@@ -528,99 +420,62 @@
         </div>
     </section>
 
-    <!-- ==================== KENAPA MEMILIH KAMI (SHOPIFY GUARANTEE) ==================== -->
     <section id="keunggulan">
         <div class="container">
             <div class="sec-head">
-                <span class="sec-kicker">Standar Kemitraan</span>
+                <span class="sec-code">// 02. Benchmark Matrix</span>
                 <h2 class="sec-title split-words">Kenapa Memilih PT. Pancasona Mitra Kerja</h2>
-                <p class="sec-sub">Perbandingan nyata antara pengelolaan SDM mandiri dengan kemitraan terstruktur.</p>
+                <p class="sec-sub">Perbandingan langsung antara pengelolaan SDM terstruktur dan rekrutmen mandiri.</p>
             </div>
-
-            <div class="compare-wrap reveal-el">
-                <div class="compare-table-scroll">
-                    <table class="compare-table">
+            <div class="matrix-wrap reveal-el">
+                <div class="matrix-scroll">
+                    <table class="matrix-table">
                         <thead>
-                            <tr>
-                                <th>Aspek Operasional</th>
-                                <th class="col-pmk">PT. Pancasona Mitra Kerja</th>
-                                <th>Rekrutmen Mandiri</th>
-                            </tr>
+                            <tr><th>Parameter</th><th class="col-pmk">PMK Tactical</th><th>Rekrutmen Mandiri</th></tr>
                         </thead>
                         <tbody>
-                            <tr>
-                                <td>Seleksi &amp; Verifikasi</td>
-                                <td class="col-pmk"><span class="tick-dark">&#10003;</span> Terstandar &amp; tersaring sejak awal</td>
-                                <td>Memakan waktu &amp; biaya internal</td>
-                            </tr>
-                            <tr>
-                                <td>Pembinaan Lapangan</td>
-                                <td class="col-pmk"><span class="tick-dark">&#10003;</span> Rutin + backup TNI / POLRI</td>
-                                <td>Bergantung pengawasan internal</td>
-                            </tr>
-                            <tr>
-                                <td>Pengganti Saat Absen</td>
-                                <td class="col-pmk"><span class="tick-dark">&#10003;</span> Garansi pengganti tanpa biaya ekstra</td>
-                                <td>Operasional berisiko terganggu</td>
-                            </tr>
-                            <tr>
-                                <td>Kepatuhan &amp; Jaminan</td>
-                                <td class="col-pmk"><span class="tick-dark">&#10003;</span> Berizin resmi &amp; dukungan BPJS/Jamsostek</td>
-                                <td>Administrasi terpisah per posisi</td>
-                            </tr>
+                            <tr><td>Seleksi &amp; Screening</td><td class="col-pmk">&#10003; Tersaring &amp; terstandar</td><td>Beban waktu &amp; biaya internal</td></tr>
+                            <tr><td>Pembinaan Lapangan</td><td class="col-pmk">&#10003; Rutin + TNI / POLRI</td><td>Bergantung pengawasan internal</td></tr>
+                            <tr><td>Backup Absensi</td><td class="col-pmk">&#10003; Garansi pengganti (0 biaya ekstra)</td><td>Operasional berpotensi tersendat</td></tr>
+                            <tr><td>Kepatuhan &amp; Jaminan</td><td class="col-pmk">&#10003; Resmi + dukungan BPJS/Jamsostek</td><td>Administrasi terpisah per posisi</td></tr>
                         </tbody>
                     </table>
                 </div>
             </div>
-
             <div class="guarantees">
-                <div class="g-card reveal-el">
-                    <div class="g-num">Garansi 01</div>
-                    <h3>Seleksi &amp; Penempatan Tepat</h3>
-                    <p>Kandidat disesuaikan dengan karakter lokasi, shift, dan tanggung jawab pekerjaan klien.</p>
-                </div>
-                <div class="g-card reveal-el">
-                    <div class="g-num">Garansi 02</div>
-                    <h3>Disiplin Terjaga</h3>
-                    <p>Kontrol berkala dari supervisor lapangan serta pembinaan khusus untuk menjaga etika kerja.</p>
-                </div>
-                <div class="g-card reveal-el">
-                    <div class="g-num">Garansi 03</div>
-                    <h3>Respons Cepat</h3>
-                    <p>Koordinasi langsung ke admin untuk eskalasi, penggantian personel, atau kebutuhan tambahan.</p>
-                </div>
+                <div class="g-card reveal-el"><div class="code">PROTOKOL // 01</div><h3>Fit-to-Role Selection</h3><p>Penyesuaian kandidat dengan shift, karakter lokasi, dan standar kerja klien.</p></div>
+                <div class="g-card reveal-el"><div class="code">PROTOKOL // 02</div><h3>Field Discipline</h3><p>Kontrol berkala dari supervisor serta pembinaan fisik dan etika.</p></div>
+                <div class="g-card reveal-el"><div class="code">PROTOKOL // 03</div><h3>Rapid Escalation</h3><p>Jalur koordinasi langsung ke admin untuk penggantian atau penambahan unit.</p></div>
             </div>
         </div>
     </section>
 
-    <section id="layanan" class="bg-canvas">
+    <section id="layanan" class="band-alt">
         <div class="container">
             <div class="sec-head">
-                <span class="sec-kicker">Katalog Penempatan</span>
+                <span class="sec-code">// 03. Active Roster</span>
                 <h2 class="sec-title split-words">Layanan Outsourcing &amp; Recruitment</h2>
-                <p class="sec-sub">Pilih kategori penempatan yang paling sesuai dengan kebutuhan operasional Anda.</p>
+                <p class="sec-sub">Filter berdasarkan divisi penempatan yang dibutuhkan.</p>
             </div>
-
             <div class="pills" role="tablist" aria-label="Filter Layanan">
-                <button type="button" class="pill active" data-filter="all">Semua (12)</button>
-                <button type="button" class="pill" data-filter="keamanan">Keamanan &amp; Fasilitas</button>
-                <button type="button" class="pill" data-filter="operasional">Operasional &amp; Logistik</button>
-                <button type="button" class="pill" data-filter="bisnis">Bisnis, Sales &amp; Admin</button>
+                <button type="button" class="pill active" data-filter="all">ALL (12)</button>
+                <button type="button" class="pill" data-filter="keamanan">KEAMANAN &amp; FASILITAS</button>
+                <button type="button" class="pill" data-filter="operasional">OPERASIONAL &amp; LOGISTIK</button>
+                <button type="button" class="pill" data-filter="bisnis">BISNIS, SALES &amp; ADMIN</button>
             </div>
-
-            <div class="catalog-grid" id="catalog-grid">
-                <article class="product-card reveal-el" data-category="keamanan"><div><span class="badge">Keamanan</span><h3>Security / Satpam</h3><p>Menjaga keamanan area kantor, karyawan, tamu, dan aset perusahaan secara disiplin.</p></div><a href="#kontak" class="product-link">Konsultasi posisi &rarr;</a></article>
-                <article class="product-card reveal-el" data-category="bisnis"><div><span class="badge">Sales</span><h3>SPG / SPB</h3><p>Menawarkan produk secara komunikatif dan membantu pencapaian target penjualan.</p></div><a href="#kontak" class="product-link">Konsultasi posisi &rarr;</a></article>
-                <article class="product-card reveal-el" data-category="keamanan"><div><span class="badge">Hospitality</span><h3>Waiters</h3><p>Pelayanan ramah kepada pelanggan, pencatatan pesanan, dan penyajian sesuai standar.</p></div><a href="#kontak" class="product-link">Konsultasi posisi &rarr;</a></article>
-                <article class="product-card reveal-el" data-category="keamanan"><div><span class="badge">Fasilitas</span><h3>OB / Cleaning Service</h3><p>Petugas kebersihan kantor, gedung, hotel, maupun pabrik dengan standar kerapian tinggi.</p></div><a href="#kontak" class="product-link">Konsultasi posisi &rarr;</a></article>
-                <article class="product-card reveal-el" data-category="operasional"><div><span class="badge">Operasional</span><h3>Driver</h3><p>Sopir operasional atau jajaran direksi dengan rekam jejak dan mobilitas teruji.</p></div><a href="#kontak" class="product-link">Konsultasi posisi &rarr;</a></article>
-                <article class="product-card reveal-el" data-category="operasional"><div><span class="badge">Logistik</span><h3>Helper Pengiriman</h3><p>Mendukung distribusi dan pengiriman barang agar aman serta tepat waktu.</p></div><a href="#kontak" class="product-link">Konsultasi posisi &rarr;</a></article>
-                <article class="product-card reveal-el" data-category="bisnis"><div><span class="badge">Administrasi</span><h3>Staf Administrasi</h3><p>Back office dan admin data entry untuk pengelolaan dokumen serta data operasional.</p></div><a href="#kontak" class="product-link">Konsultasi posisi &rarr;</a></article>
-                <article class="product-card reveal-el" data-category="bisnis"><div><span class="badge">HR</span><h3>HR Specialist</h3><p>Mengelola rekrutmen, hubungan karyawan, pelatihan, dan kompensasi secara terstruktur.</p></div><a href="#kontak" class="product-link">Konsultasi posisi &rarr;</a></article>
-                <article class="product-card reveal-el" data-category="bisnis"><div><span class="badge">Retail</span><h3>SMD (Sales Merchandiser)</h3><p>Memastikan ketersediaan stok rak, planogram rapi, dan visibilitas produk optimal.</p></div><a href="#kontak" class="product-link">Konsultasi posisi &rarr;</a></article>
-                <article class="product-card reveal-el" data-category="operasional"><div><span class="badge">Gudang</span><h3>Staff Gudang</h3><p>Penyiapan, penyimpanan, penataan, dan audit stok barang secara akurat.</p></div><a href="#kontak" class="product-link">Konsultasi posisi &rarr;</a></article>
-                <article class="product-card reveal-el" data-category="bisnis"><div><span class="badge">Layanan</span><h3>Customer Service</h3><p>Penanganan pertanyaan, saran, dan keluhan konsumen dengan respons cepat.</p></div><a href="#kontak" class="product-link">Konsultasi posisi &rarr;</a></article>
-                <article class="product-card reveal-el" data-category="bisnis"><div><span class="badge">Keuangan</span><h3>Debt Collector</h3><p>Penagihan pembayaran debitur secara profesional sesuai prosedur yang berlaku.</p></div><a href="#kontak" class="product-link">Konsultasi posisi &rarr;</a></article>
+            <div class="role-grid" id="role-grid">
+                <article class="role-card reveal-el" data-category="keamanan"><div><span class="rank">CLASS // SEC</span><h3>Security / Satpam</h3><p>Menjaga keamanan area kantor, karyawan, tamu, dan aset perusahaan secara disiplin.</p></div><a href="#kontak" class="role-cta">Request unit &rarr;</a></article>
+                <article class="role-card reveal-el" data-category="bisnis"><div><span class="rank">CLASS // SLS</span><h3>SPG / SPB</h3><p>Menawarkan produk secara komunikatif dan membantu mencapai target penjualan.</p></div><a href="#kontak" class="role-cta">Request unit &rarr;</a></article>
+                <article class="role-card reveal-el" data-category="keamanan"><div><span class="rank">CLASS // HSP</span><h3>Waiters</h3><p>Pelayanan ramah kepada pelanggan, pencatatan pesanan, dan penyajian sesuai standar.</p></div><a href="#kontak" class="role-cta">Request unit &rarr;</a></article>
+                <article class="role-card reveal-el" data-category="keamanan"><div><span class="rank">CLASS // FAC</span><h3>OB / Cleaning Service</h3><p>Petugas kebersihan kantor, gedung, hotel, maupun pabrik dengan standar kerapian tinggi.</p></div><a href="#kontak" class="role-cta">Request unit &rarr;</a></article>
+                <article class="role-card reveal-el" data-category="operasional"><div><span class="rank">CLASS // DRV</span><h3>Driver</h3><p>Sopir operasional atau jajaran direksi dengan rekam jejak dan mobilitas teruji.</p></div><a href="#kontak" class="role-cta">Request unit &rarr;</a></article>
+                <article class="role-card reveal-el" data-category="operasional"><div><span class="rank">CLASS // LOG</span><h3>Helper Pengiriman</h3><p>Mendukung distribusi dan pengiriman barang agar aman serta tepat waktu.</p></div><a href="#kontak" class="role-cta">Request unit &rarr;</a></article>
+                <article class="role-card reveal-el" data-category="bisnis"><div><span class="rank">CLASS // ADM</span><h3>Staf Administrasi</h3><p>Back office dan admin data entry untuk pengelolaan dokumen serta data operasional.</p></div><a href="#kontak" class="role-cta">Request unit &rarr;</a></article>
+                <article class="role-card reveal-el" data-category="bisnis"><div><span class="rank">CLASS // HRS</span><h3>HR Specialist</h3><p>Mengelola rekrutmen, hubungan karyawan, pelatihan, dan kompensasi secara terstruktur.</p></div><a href="#kontak" class="role-cta">Request unit &rarr;</a></article>
+                <article class="role-card reveal-el" data-category="bisnis"><div><span class="rank">CLASS // SMD</span><h3>SMD (Sales Merchandiser)</h3><p>Memastikan ketersediaan stok rak, planogram rapi, dan visibilitas produk optimal.</p></div><a href="#kontak" class="role-cta">Request unit &rarr;</a></article>
+                <article class="role-card reveal-el" data-category="operasional"><div><span class="rank">CLASS // WHS</span><h3>Staff Gudang</h3><p>Penyiapan, penyimpanan, penataan, dan audit stok barang secara akurat.</p></div><a href="#kontak" class="role-cta">Request unit &rarr;</a></article>
+                <article class="role-card reveal-el" data-category="bisnis"><div><span class="rank">CLASS // CSR</span><h3>Customer Service</h3><p>Penanganan pertanyaan, saran, dan keluhan konsumen dengan respons cepat.</p></div><a href="#kontak" class="role-cta">Request unit &rarr;</a></article>
+                <article class="role-card reveal-el" data-category="bisnis"><div><span class="rank">CLASS // FIN</span><h3>Debt Collector</h3><p>Penagihan pembayaran debitur secara profesional sesuai prosedur yang berlaku.</p></div><a href="#kontak" class="role-cta">Request unit &rarr;</a></article>
             </div>
         </div>
     </section>
@@ -628,64 +483,64 @@
     <section id="galeri">
         <div class="container">
             <div class="sec-head">
-                <span class="sec-kicker">Lookbook Lapangan</span>
+                <span class="sec-code">// 04. Field Log</span>
                 <h2 class="sec-title split-words">Galeri Aktivitas &amp; Operasional</h2>
-                <p class="sec-sub">Klik foto untuk melihat pratinjau penuh.</p>
+                <p class="sec-sub">Klik foto untuk memperbesar tampilan.</p>
             </div>
             <div class="pills" role="tablist" aria-label="Filter Galeri">
-                <button type="button" class="pill g-pill active" data-gfilter="all">Semua (7)</button>
-                <button type="button" class="pill g-pill" data-gfilter="security">Security</button>
-                <button type="button" class="pill g-pill" data-gfilter="rekrutmen">Rekrutmen</button>
-                <button type="button" class="pill g-pill" data-gfilter="kantor">Kantor &amp; Rapat</button>
+                <button type="button" class="pill g-pill active" data-gfilter="all">ALL (7)</button>
+                <button type="button" class="pill g-pill" data-gfilter="security">SECURITY</button>
+                <button type="button" class="pill g-pill" data-gfilter="rekrutmen">REKRUTMEN</button>
+                <button type="button" class="pill g-pill" data-gfilter="kantor">KANTOR &amp; RAPAT</button>
             </div>
-            <div class="lookbook-grid" id="lookbook-grid">
-                <button type="button" class="look-card reveal-el" data-gcat="security" data-src="foto1.jpg" data-title="Briefing / Apel Security"><div class="look-media"><img src="foto1.jpg" alt="Briefing / Apel Security" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">Foto belum dimuat</div></div><div class="look-body"><h3>Briefing / Apel Security</h3><span>Security</span></div></button>
-                <button type="button" class="look-card reveal-el" data-gcat="security" data-src="foto2.jpg" data-title="Pengawasan Lapangan Security"><div class="look-media"><img src="foto2.jpg" alt="Pengawasan Lapangan Security" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">Foto belum dimuat</div></div><div class="look-body"><h3>Pengawasan Lapangan Security</h3><span>Security</span></div></button>
-                <button type="button" class="look-card reveal-el" data-gcat="security" data-src="foto3.jpg" data-title="Tim Security &amp; Pembina"><div class="look-media"><img src="foto3.jpg" alt="Tim Security & Pembina" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">Foto belum dimuat</div></div><div class="look-body"><h3>Tim Security &amp; Pembina</h3><span>Security</span></div></button>
-                <button type="button" class="look-card reveal-el" data-gcat="rekrutmen" data-src="foto4.jpg" data-title="Wawancara / Seleksi Kandidat"><div class="look-media"><img src="foto4.jpg" alt="Wawancara / Seleksi Kandidat" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">Foto belum dimuat</div></div><div class="look-body"><h3>Wawancara / Seleksi Kandidat</h3><span>Rekrutmen</span></div></button>
-                <button type="button" class="look-card reveal-el" data-gcat="kantor" data-src="foto5.jpg" data-title="Tampak Depan Kantor Pusat"><div class="look-media"><img src="foto5.jpg" alt="Tampak Depan Kantor Pusat" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">Foto belum dimuat</div></div><div class="look-body"><h3>Tampak Depan Kantor Pusat</h3><span>Kantor &amp; Rapat</span></div></button>
-                <button type="button" class="look-card reveal-el" data-gcat="rekrutmen" data-src="foto6.jpg" data-title="Proses Rekrutmen / Administrasi"><div class="look-media"><img src="foto6.jpg" alt="Proses Rekrutmen / Administrasi" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">Foto belum dimuat</div></div><div class="look-body"><h3>Proses Rekrutmen / Administrasi</h3><span>Rekrutmen</span></div></button>
-                <button type="button" class="look-card reveal-el" data-gcat="kantor" data-src="foto7.jpg" data-title="Rapat Manajemen &amp; Operasional"><div class="look-media"><img src="foto7.jpg" alt="Rapat Manajemen & Operasional" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">Foto belum dimuat</div></div><div class="look-body"><h3>Rapat Manajemen &amp; Operasional</h3><span>Kantor &amp; Rapat</span></div></button>
+            <div class="look-grid" id="look-grid">
+                <button type="button" class="look-card reveal-el" data-gcat="security" data-src="foto1.jpg" data-title="Briefing / Apel Security"><div class="look-thumb"><img src="foto1.jpg" alt="Briefing / Apel Security" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">IMG_01 // PENDING</div></div><div class="look-meta"><h3>Briefing / Apel Security</h3><span>SECURITY</span></div></button>
+                <button type="button" class="look-card reveal-el" data-gcat="security" data-src="foto2.jpg" data-title="Pengawasan Lapangan Security"><div class="look-thumb"><img src="foto2.jpg" alt="Pengawasan Lapangan Security" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">IMG_02 // PENDING</div></div><div class="look-meta"><h3>Pengawasan Lapangan Security</h3><span>SECURITY</span></div></button>
+                <button type="button" class="look-card reveal-el" data-gcat="security" data-src="foto3.jpg" data-title="Tim Security &amp; Pembina"><div class="look-thumb"><img src="foto3.jpg" alt="Tim Security & Pembina" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">IMG_03 // PENDING</div></div><div class="look-meta"><h3>Tim Security &amp; Pembina</h3><span>SECURITY</span></div></button>
+                <button type="button" class="look-card reveal-el" data-gcat="rekrutmen" data-src="foto4.jpg" data-title="Wawancara / Seleksi Kandidat"><div class="look-thumb"><img src="foto4.jpg" alt="Wawancara / Seleksi Kandidat" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">IMG_04 // PENDING</div></div><div class="look-meta"><h3>Wawancara / Seleksi Kandidat</h3><span>REKRUTMEN</span></div></button>
+                <button type="button" class="look-card reveal-el" data-gcat="kantor" data-src="foto5.jpg" data-title="Tampak Depan Kantor Pusat"><div class="look-thumb"><img src="foto5.jpg" alt="Tampak Depan Kantor Pusat" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">IMG_05 // PENDING</div></div><div class="look-meta"><h3>Tampak Depan Kantor Pusat</h3><span>KANTOR &amp; RAPAT</span></div></button>
+                <button type="button" class="look-card reveal-el" data-gcat="rekrutmen" data-src="foto6.jpg" data-title="Proses Rekrutmen / Administrasi"><div class="look-thumb"><img src="foto6.jpg" alt="Proses Rekrutmen / Administrasi" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">IMG_06 // PENDING</div></div><div class="look-meta"><h3>Proses Rekrutmen / Administrasi</h3><span>REKRUTMEN</span></div></button>
+                <button type="button" class="look-card reveal-el" data-gcat="kantor" data-src="foto7.jpg" data-title="Rapat Manajemen &amp; Operasional"><div class="look-thumb"><img src="foto7.jpg" alt="Rapat Manajemen & Operasional" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><div class="look-fallback" style="display:none;">IMG_07 // PENDING</div></div><div class="look-meta"><h3>Rapat Manajemen &amp; Operasional</h3><span>KANTOR &amp; RAPAT</span></div></button>
             </div>
         </div>
     </section>
 
     <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau Foto">
-        <div class="lightbox-inner">
+        <div class="lightbox-box">
             <button type="button" class="lightbox-x" id="lightbox-x" aria-label="Tutup">&times;</button>
             <img id="lightbox-img" src="" alt="">
             <div class="lightbox-bar" id="lightbox-title"></div>
         </div>
     </div>
 
-    <section id="standar" class="bg-canvas">
+    <section id="standar" class="band-alt">
         <div class="container">
             <div class="sec-head">
-                <span class="sec-kicker">Kualitas &amp; Disiplin</span>
+                <span class="sec-code">// 05. Training &amp; SOP</span>
                 <h2 class="sec-title split-words">Standar &amp; Sistem Pembinaan</h2>
                 <p class="sec-sub">Seleksi ketat, pembinaan rutin, dan pelatihan khusus untuk menjaga performa di lapangan.</p>
             </div>
             <div class="tabs">
-                <button type="button" class="tab active" data-tab="kriteria">Kriteria &amp; Nilai Tambah</button>
-                <button type="button" class="tab" data-tab="pembinaan">Sistem Pembinaan</button>
-                <button type="button" class="tab" data-tab="security">Standar Security</button>
+                <button type="button" class="tab active" data-tab="kriteria">KRITERIA &amp; NILAI TAMBAH</button>
+                <button type="button" class="tab" data-tab="pembinaan">SISTEM PEMBINAAN</button>
+                <button type="button" class="tab" data-tab="security">STANDAR SECURITY</button>
             </div>
             <div class="panel active" id="panel-kriteria">
                 <div class="two-col">
-                    <div class="surface-card"><h3 style="font-size:16px; font-weight:800; margin-bottom:10px;">Kriteria &amp; Attitude</h3><ul class="list-clean"><li><span class="tick-dark">&#10003;</span>Pendidikan memadai, keahlian, dan pengalaman relevan.</li><li><span class="tick-dark">&#10003;</span>Penampilan rapi dan kecakapan kerja sesuai standar klien.</li><li><span class="tick-dark">&#10003;</span>Loyalitas, kejujuran, disiplin, dan tanggung jawab.</li></ul></div>
-                    <div class="surface-card"><h3 style="font-size:16px; font-weight:800; margin-bottom:10px;">Nilai Tambah Klien</h3><ul class="list-clean"><li><span class="tick-dark">&#10003;</span>Dukungan administrasi Jamsostek / BPJS.</li><li><span class="tick-dark">&#10003;</span>Garansi pengganti tanpa biaya tambahan bila berhalangan.</li><li><span class="tick-dark">&#10003;</span>Backup pembinaan &amp; kontrol bersama TNI/POLRI.</li></ul></div>
+                    <div class="panel-card"><h3 style="font-size:15.5px; font-weight:800; color:var(--gold); margin-bottom:10px;">Kriteria &amp; Attitude</h3><ul class="list-hud"><li><span class="glyph">&#9656;</span>Pendidikan memadai, keahlian, dan pengalaman relevan.</li><li><span class="glyph">&#9656;</span>Penampilan rapi dan kecakapan kerja sesuai standar klien.</li><li><span class="glyph">&#9656;</span>Loyalitas, kejujuran, disiplin, dan tanggung jawab.</li></ul></div>
+                    <div class="panel-card"><h3 style="font-size:15.5px; font-weight:800; color:var(--cyan); margin-bottom:10px;">Nilai Tambah Klien</h3><ul class="list-hud"><li><span class="glyph">&#9656;</span>Dukungan administrasi Jamsostek / BPJS.</li><li><span class="glyph">&#9656;</span>Garansi pengganti tanpa biaya tambahan bila berhalangan.</li><li><span class="glyph">&#9656;</span>Backup pembinaan &amp; kontrol bersama TNI/POLRI.</li></ul></div>
                 </div>
             </div>
             <div class="panel" id="panel-pembinaan">
                 <div class="two-col">
-                    <div class="surface-card"><h3 style="font-size:16px; font-weight:800; margin-bottom:8px;">Pembinaan Rutin</h3><p style="font-size:14px; color:var(--ink-soft);">Evaluasi berkala oleh Supervisor, Staff PMK, dan Pembina Lapangan agar kendala cepat tertangani.</p></div>
-                    <div class="surface-card"><h3 style="font-size:16px; font-weight:800; margin-bottom:8px;">Pembinaan Khusus</h3><p style="font-size:14px; color:var(--ink-soft);">Sesi terjadwal bersama pembina POLRI serta penguatan fisik bersama anggota TNI.</p></div>
+                    <div class="panel-card"><h3 style="font-size:15.5px; font-weight:800; color:var(--gold); margin-bottom:8px;">Pembinaan Rutin</h3><p style="font-size:13.5px; color:var(--ink-muted);">Evaluasi berkala oleh Supervisor, Staff PMK, dan Pembina Lapangan agar kendala cepat tertangani.</p></div>
+                    <div class="panel-card"><h3 style="font-size:15.5px; font-weight:800; color:var(--cyan); margin-bottom:8px;">Pembinaan Khusus</h3><p style="font-size:13.5px; color:var(--ink-muted);">Sesi terjadwal bersama pembina POLRI serta penguatan fisik bersama anggota TNI.</p></div>
                 </div>
             </div>
             <div class="panel" id="panel-security">
                 <div class="two-col">
-                    <div class="surface-card"><h3 style="font-size:16px; font-weight:800; margin-bottom:10px;">Penampilan &amp; Perlengkapan</h3><ul class="list-clean"><li><span class="tick-dark">&#10003;</span>Potongan rambut rapi standar (3/2/1 cm).</li><li><span class="tick-dark">&#10003;</span>PDH/PDL cream lengkap dengan KTA, atribut, kopel, tali kur, topi, sepatu.</li><li><span class="tick-dark">&#10003;</span>Perlengkapan tugas: borgol, tongkat, HT, HP, rompi.</li></ul></div>
-                    <div class="surface-card"><h3 style="font-size:16px; font-weight:800; margin-bottom:10px;">Materi Pelatihan</h3><ul class="list-clean"><li><span class="tick-dark">&#10003;</span>Turjawali, KUHP &amp; KUHAP, dasar PPPK, mutasi.</li><li><span class="tick-dark">&#10003;</span>PBB, pengaturan lalu lintas, senam borgol.</li><li><span class="tick-dark">&#10003;</span>Dasar bela diri &amp; pencegahan preventif.</li></ul></div>
+                    <div class="panel-card"><h3 style="font-size:15.5px; font-weight:800; color:var(--gold); margin-bottom:10px;">Penampilan &amp; Perlengkapan</h3><ul class="list-hud"><li><span class="glyph">&#9656;</span>Potongan rambut rapi standar (3/2/1 cm).</li><li><span class="glyph">&#9656;</span>PDH/PDL cream lengkap dengan KTA, atribut, kopel, tali kur, topi, sepatu.</li><li><span class="glyph">&#9656;</span>Perlengkapan tugas: borgol, tongkat, HT, HP, rompi.</li></ul></div>
+                    <div class="panel-card"><h3 style="font-size:15.5px; font-weight:800; color:var(--cyan); margin-bottom:10px;">Materi Pelatihan</h3><ul class="list-hud"><li><span class="glyph">&#9656;</span>Turjawali, KUHP &amp; KUHAP, dasar PPPK, mutasi.</li><li><span class="glyph">&#9656;</span>PBB, pengaturan lalu lintas, senam borgol.</li><li><span class="glyph">&#9656;</span>Dasar bela diri &amp; pencegahan preventif.</li></ul></div>
                 </div>
             </div>
         </div>
@@ -694,12 +549,12 @@
     <section id="legalitas">
         <div class="container">
             <div class="sec-head">
-                <span class="sec-kicker">Trust Center</span>
+                <span class="sec-code">// 06. Compliance &amp; Legal</span>
                 <h2 class="sec-title split-words">Identitas Resmi &amp; Legalitas</h2>
                 <p class="sec-sub">Operasional selaras dengan regulasi ketenagakerjaan Indonesia.</p>
             </div>
             <div class="legal-grid">
-                <div class="surface-card reveal-el">
+                <div class="panel-card reveal-el">
                     <div class="meta-row"><small>Nama Perusahaan</small><strong>PT. Pancasona Mitra Kerja</strong></div>
                     <div class="meta-row"><small>Akta Notaris</small><strong>Nomor: 1 Tanggal 4 Mei 2026</strong></div>
                     <div class="meta-row"><small>Notaris</small><strong>Ricky Sanjaya, S.H., M.Kn.</strong></div>
@@ -717,14 +572,14 @@
         </div>
     </section>
 
-    <section id="struktur" class="bg-canvas">
+    <section id="struktur" class="band-alt">
         <div class="container">
             <div class="sec-head">
-                <span class="sec-kicker">Kepemimpinan</span>
+                <span class="sec-code">// 07. Command Chain</span>
                 <h2 class="sec-title split-words">Struktur Organisasi</h2>
                 <p class="sec-sub">Jajaran manajemen yang mengawal operasional dan kepatuhan.</p>
             </div>
-            <div class="ceo-banner reveal-el"><small>Direktur Utama</small><strong>Seppim Harianto</strong></div>
+            <div class="ceo-box reveal-el"><small>Direktur Utama</small><strong>Seppim Harianto</strong></div>
             <div class="org-grid">
                 <div class="org-card reveal-el"><div class="avatar">AH</div><small>General Manager</small><strong>Alif Hari Darmawan</strong></div>
                 <div class="org-card reveal-el"><div class="avatar">EP</div><small>Pembina Lapangan</small><strong>Eko Prasetyo Y.P</strong></div>
@@ -739,12 +594,12 @@
     <section id="kontak">
         <div class="container">
             <div class="sec-head">
-                <span class="sec-kicker">Konsultasi</span>
+                <span class="sec-code">// 08. Dispatch Link</span>
                 <h2 class="sec-title split-words">Kontak Kantor Pusat</h2>
                 <p class="sec-sub">Diskusikan kebutuhan tenaga kerja perusahaan Anda langsung dengan admin.</p>
             </div>
             <div class="contact-grid">
-                <div class="surface-card reveal-el">
+                <div class="panel-card reveal-el">
                     <div class="meta-row"><small>Alamat</small><strong>Perumahan Graha Saptoraya Blok F/11, Boro Jambangan, Saptorenggo, Kec. Pakis, Kab. Malang, Jawa Timur 65154</strong></div>
                     <div class="meta-row">
                         <small>WhatsApp Admin</small>
@@ -753,13 +608,13 @@
                     </div>
                     <div class="meta-row"><small>Email</small><strong>ptpancasonamitrakerja@gmail.com</strong></div>
                 </div>
-                <div class="surface-card reveal-el">
-                    <h3 style="font-size:17px; font-weight:800; margin-bottom:14px;">Kirim Pesan via WhatsApp</h3>
+                <div class="panel-card reveal-el">
+                    <h3 style="font-size:16.5px; font-weight:800; color:var(--gold); margin-bottom:14px;">Kirim Pesan via WhatsApp</h3>
                     <form id="contact-form" novalidate>
-                        <div class="field"><label for="nama">Nama Lengkap</label><input type="text" id="nama" class="input" maxlength="80" required></div>
-                        <div class="field"><label for="perusahaan">Nama Perusahaan (Opsional)</label><input type="text" id="perusahaan" class="input" maxlength="100"></div>
+                        <div class="field"><label for="nama">NAMA LENGKAP</label><input type="text" id="nama" class="input" maxlength="80" required></div>
+                        <div class="field"><label for="perusahaan">NAMA PERUSAHAAN (OPSIONAL)</label><input type="text" id="perusahaan" class="input" maxlength="100"></div>
                         <div class="field">
-                            <label for="layanan-select">Layanan yang Dibutuhkan</label>
+                            <label for="layanan-select">LAYANAN YANG DIBUTUHKAN</label>
                             <select id="layanan-select" class="input">
                                 <option value="Outsourcing Security / Satpam">Outsourcing Security / Satpam</option>
                                 <option value="OB / Cleaning Service">OB / Cleaning Service</option>
@@ -769,7 +624,7 @@
                                 <option value="Recruitment Tenaga Kerja">Recruitment Tenaga Kerja</option>
                             </select>
                         </div>
-                        <div class="field"><label for="pesan">Detail Kebutuhan</label><textarea id="pesan" rows="3" class="input" maxlength="500" required></textarea></div>
+                        <div class="field"><label for="pesan">DETAIL KEBUTUHAN</label><textarea id="pesan" rows="3" class="input" maxlength="500" required></textarea></div>
                         <button type="submit" class="btn btn-wa" style="width:100%;">Lanjutkan ke WhatsApp</button>
                     </form>
                 </div>
@@ -781,13 +636,13 @@
         <div class="container">
             <div class="footer-grid">
                 <div>
-                    <div class="brand" style="margin-bottom:10px;"><img src="logo.png" alt="Logo PMK" class="brand-logo" onerror="this.style.display='none';"><span><span class="brand-name" style="color:#fff;">PT. PANCASONA MITRA KERJA</span><br><span class="brand-sub">Outsourcing &amp; Recruitment</span></span></div>
+                    <div class="brand" style="margin-bottom:10px;"><img src="logo.png" alt="Logo PMK" class="brand-logo" onerror="this.style.display='none';"><span><span class="brand-name" style="color:#fff;">PT. PANCASONA MITRA KERJA</span><br><span class="brand-sub">Hunter Ops // PMK</span></span></div>
                     <p style="font-size:13px; max-width:340px;">Penyedia tenaga kerja profesional, terampil, disiplin, dan berizin resmi di Indonesia.</p>
                 </div>
-                <div><h4>Navigasi</h4><ul><li><a href="#tentang">Tentang</a></li><li><a href="#keunggulan">Keunggulan</a></li><li><a href="#layanan">Layanan</a></li><li><a href="#galeri">Galeri</a></li><li><a href="#legalitas">Legalitas</a></li><li><a href="404.html">Halaman 404</a></li></ul></div>
+                <div><h4>Navigasi</h4><ul><li><a href="#tentang">Profil</a></li><li><a href="#keunggulan">Matriks</a></li><li><a href="#layanan">Roster</a></li><li><a href="#galeri">Field Log</a></li><li><a href="#legalitas">Legalitas</a></li><li><a href="404.html">404</a></li></ul></div>
                 <div><h4>Kontak</h4><ul><li>Graha Saptoraya Blok F/11, Pakis, Malang</li><li>+62 813-9171-191</li><li>ptpancasonamitrakerja@gmail.com</li></ul></div>
             </div>
-            <div class="footer-bottom"><span>&copy; 2026 PT. Pancasona Mitra Kerja.</span><span>Malang, Jawa Timur</span></div>
+            <div class="footer-bottom"><span>&copy; 2026 PT. Pancasona Mitra Kerja.</span><span>MALANG // ID</span></div>
         </div>
     </footer>
 
@@ -797,8 +652,8 @@
     </a>
 
     <div class="toast" id="toast" role="status">
-        <strong id="toast-title" style="color:var(--gold-bright); font-size:13px;"></strong>
-        <p id="toast-text" style="font-size:12.5px; color:#E2E8F0; margin-top:4px;"></p>
+        <strong id="toast-title" style="color:var(--gold); font-size:13px;"></strong>
+        <p id="toast-text" style="font-size:12.5px; color:#CBD5E1; margin-top:4px;"></p>
         <div class="toast-actions">
             <button type="button" class="btn btn-gold btn-sm" id="copy-wa">Salin +62 813-9171-191</button>
             <button type="button" class="btn btn-ghost btn-sm" id="close-toast">Tutup</button>
@@ -861,11 +716,11 @@
             drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('open')));
 
             const sPills = document.querySelectorAll('.pill:not(.g-pill)');
-            const pCards = document.querySelectorAll('.product-card');
+            const rCards = document.querySelectorAll('.role-card');
             sPills.forEach(b => b.addEventListener('click', () => {
                 sPills.forEach(x => x.classList.remove('active')); b.classList.add('active');
                 const f = b.dataset.filter;
-                pCards.forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.category !== f));
+                rCards.forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.category !== f));
             }));
 
             const gPills = document.querySelectorAll('.g-pill');
