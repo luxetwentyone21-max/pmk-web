@@ -6,7 +6,8 @@
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: 'unsafe-inline'; script-src 'self' https://cdnjs.cloudflare.com 'unsafe-inline'; img-src 'self' https: data:; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https:; frame-ancestors 'self'; upgrade-insecure-requests;">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: 'unsafe-inline'; script-src 'self' https://cdnjs.cloudflare.com 'unsafe-inline'; img-src 'self' https: data:; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https:; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; frame-ancestors 'self'; upgrade-insecure-requests;">
 
     <title>PT. Pancasona Mitra Kerja — Outsourcing &amp; Recruitment Profesional</title>
     <meta name="description" content="PT. Pancasona Mitra Kerja adalah perusahaan outsourcing dan recruitment tenaga kerja profesional di Malang, Jawa Timur. Menyediakan Security, OB, Driver, Admin, SPG/SMD, dan pembinaan terpadu.">
@@ -41,7 +42,7 @@
             --bg-surface: #0E1D39;
             --ink: #F4F7FB;
             --ink-soft: #B8C4D6;
-            --ink-muted: #8696B0;
+            --ink-muted: #93A3BD;
             --gold: #D4A84F;
             --gold-soft: rgba(212, 168, 79, 0.16);
             --gold-line: rgba(212, 168, 79, 0.34);
@@ -78,7 +79,7 @@
         input, textarea, select { -webkit-user-select: text; user-select: text; }
         img, svg { display: block; max-width: 100%; }
         a { color: inherit; text-decoration: none; }
-        button, input, select, textarea { font-family: inherit; }
+        button, input, select, textarea { font-family: inherit; color: inherit; }
         button { cursor: pointer; border: none; background: none; }
 
         /* GSAP Split Words */
@@ -210,7 +211,7 @@
         .dossier-badge { font-family: var(--font-mono); font-size: 10.5px; color: var(--gold); letter-spacing: 0.08em; text-align: right; margin-bottom: 6px; }
         .logo-frame { width: 106px; height: 106px; margin: 0 auto 16px; background: #fff; border-radius: 22px; padding: 11px; display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28); }
         .logo-frame img { width: 100%; height: 100%; object-fit: contain; }
-        .dossier-card h2 { font-family: var(--font-display); text-align: center; font-size: 19px; font-weight: 800; }
+        .dossier-card h2 { font-family: var(--font-display); text-align: center; font-size: 19px; font-weight: 800; color: var(--ink); }
         .dossier-card .loc { text-align: center; font-size: 12.5px; color: var(--ink-muted); margin: 4px 0 20px; }
         .dossier-points { list-style: none; display: grid; gap: 12px; border-top: 1px solid var(--hairline); padding-top: 18px; font-size: 13.5px; color: var(--ink-soft); }
         .dossier-points li { display: flex; gap: 10px; align-items: flex-start; }
@@ -257,7 +258,7 @@
         @media (min-width: 768px) { .guarantees { grid-template-columns: repeat(3, 1fr); } }
         .g-card { background: rgba(17, 34, 66, 0.68); border: 1px solid var(--hairline); border-radius: var(--r-md); padding: 22px; }
         .g-card .label { font-family: var(--font-mono); font-size: 11px; color: var(--cyan); margin-bottom: 6px; }
-        .g-card h3 { font-family: var(--font-display); font-size: 16px; margin-bottom: 6px; }
+        .g-card h3 { font-family: var(--font-display); font-size: 16px; margin-bottom: 6px; color: var(--ink); }
         .g-card p { font-size: 13.5px; color: var(--ink-soft); }
 
         /* Filter Bar */
@@ -273,31 +274,35 @@
         .role-card:hover { transform: translateY(-4px); border-color: var(--gold-line); }
         .role-card.hidden, .look-card.hidden { display: none; }
         .chip { align-self: flex-start; font-size: 11px; font-weight: 600; color: var(--gold); background: var(--gold-soft); padding: 4px 11px; border-radius: var(--r-pill); }
-        .role-card h3 { font-family: var(--font-display); font-size: 17px; margin-bottom: 4px; }
+        .role-card h3 { font-family: var(--font-display); font-size: 17px; margin-bottom: 4px; color: var(--ink); }
         .role-card p { font-size: 13.5px; color: var(--ink-soft); }
         .role-link { font-size: 12.5px; font-weight: 600; color: var(--cyan); }
 
-        /* Gallery */
+        /* Gallery — Fix kontras judul foto */
         .look-grid { display: grid; grid-template-columns: 1fr; gap: 18px; min-width: 0; }
         @media (min-width: 640px) { .look-grid { grid-template-columns: repeat(2, 1fr); } }
         @media (min-width: 1060px) { .look-grid { grid-template-columns: repeat(3, 1fr); } }
-        .look-card { width: 100%; min-width: 0; text-align: left; background: rgba(17, 34, 66, 0.72); border: 1px solid var(--hairline); border-radius: var(--r-md); overflow: hidden; transition: transform 0.25s ease, border-color 0.25s ease; }
+        .look-card {
+            width: 100%; min-width: 0; text-align: left; color: var(--ink);
+            background: rgba(17, 34, 66, 0.78); border: 1px solid var(--hairline); border-radius: var(--r-md);
+            overflow: hidden; transition: transform 0.25s ease, border-color 0.25s ease;
+        }
         .look-card:hover { transform: translateY(-4px); border-color: var(--gold-line); }
         .look-thumb { width: 100%; aspect-ratio: 16 / 10; background: #040B18; overflow: hidden; }
         .look-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s ease; }
         .look-card:hover .look-thumb img { transform: scale(1.04); }
         .look-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11.5px; color: var(--gold); padding: 16px; }
-        .look-meta { padding: 15px 18px; }
-        .look-meta h3 { font-family: var(--font-display); font-size: 15px; }
-        .look-meta span { font-size: 12px; color: var(--ink-muted); }
+        .look-meta { padding: 16px 18px; background: rgba(11, 25, 51, 0.92); }
+        .look-meta h3 { font-family: var(--font-display); font-size: 15px; font-weight: 700; color: #FFFFFF; margin-bottom: 3px; line-height: 1.35; }
+        .look-meta span { display: inline-block; font-size: 12px; font-weight: 500; color: var(--gold); }
 
         /* Lightbox */
         .lightbox { position: fixed; inset: 0; z-index: 90; background: rgba(3, 8, 18, 0.9); backdrop-filter: blur(8px); display: none; align-items: center; justify-content: center; padding: 20px; }
         .lightbox.open { display: flex; }
         .lightbox-box { position: relative; width: 100%; max-width: 840px; background: var(--bg-navy); border: 1px solid var(--gold-line); border-radius: var(--r-md); overflow: hidden; }
         .lightbox-box img { width: 100%; max-height: 72vh; object-fit: contain; background: #030711; }
-        .lightbox-bar { padding: 14px 18px; font-weight: 600; }
-        .lightbox-x { position: absolute; top: 12px; right: 12px; width: 36px; height: 36px; border-radius: var(--r-pill); background: rgba(7, 17, 36, 0.8); color: #fff; font-size: 19px; }
+        .lightbox-bar { padding: 14px 18px; font-weight: 600; color: #FFFFFF; }
+        .lightbox-x { position: absolute; top: 12px; right: 12px; width: 36px; height: 36px; border-radius: var(--r-pill); background: rgba(7, 17, 36, 0.85); color: #fff; font-size: 19px; }
 
         /* Tabs, Legal, Org, Contact */
         .tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 28px; }
@@ -313,7 +318,7 @@
         .meta-row { padding: 12px 0; border-bottom: 1px solid var(--hairline); }
         .meta-row:last-child { border-bottom: none; }
         .meta-row small { display: block; font-size: 11px; color: var(--ink-muted); margin-bottom: 2px; }
-        .meta-row strong { font-size: 14px; font-weight: 600; word-break: break-word; }
+        .meta-row strong { font-size: 14px; font-weight: 600; word-break: break-word; color: var(--ink); }
 
         .acc-item { border: 1px solid var(--hairline); border-radius: var(--r-sm); background: rgba(17, 34, 66, 0.65); margin-bottom: 10px; overflow: hidden; }
         .acc-btn { width: 100%; display: flex; justify-content: space-between; gap: 12px; padding: 16px 20px; text-align: left; font-size: 14px; font-weight: 600; color: var(--ink); }
@@ -322,7 +327,7 @@
 
         .ceo-card { max-width: 360px; margin: 0 auto 24px; text-align: center; background: linear-gradient(135deg, rgba(212, 168, 79, 0.16), rgba(17, 34, 66, 0.9)); border: 1px solid var(--gold-line); border-radius: var(--r-md); padding: 22px; }
         .ceo-card small { font-size: 11.5px; color: var(--gold); font-weight: 600; }
-        .ceo-card strong { display: block; font-family: var(--font-display); font-size: 19px; margin-top: 4px; }
+        .ceo-card strong { display: block; font-family: var(--font-display); font-size: 19px; margin-top: 4px; color: var(--ink); }
 
         .org-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
         @media (min-width: 640px) { .org-grid { grid-template-columns: repeat(2, 1fr); } }
@@ -331,7 +336,7 @@
         .org-card:hover { transform: translateY(-3px); border-color: var(--gold-line); }
         .avatar { width: 46px; height: 46px; margin: 0 auto 12px; border-radius: var(--r-pill); background: var(--gold-soft); border: 1px solid var(--gold-line); color: var(--gold); font-family: var(--font-display); font-weight: 700; display: flex; align-items: center; justify-content: center; }
         .org-card small { font-size: 11.5px; color: var(--cyan); font-weight: 500; }
-        .org-card strong { display: block; font-family: var(--font-display); font-size: 15px; margin-top: 3px; }
+        .org-card strong { display: block; font-family: var(--font-display); font-size: 15px; margin-top: 3px; color: var(--ink); }
 
         .contact-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
         @media (min-width: 960px) { .contact-grid { grid-template-columns: 0.95fr 1.05fr; } }
@@ -662,7 +667,7 @@
                 </div>
                 <div class="lux-card reveal-el">
                     <h3 style="font-family:var(--font-display); font-size:18px; color:var(--gold); margin-bottom:16px;">Kirim pesan via WhatsApp</h3>
-                    <form id="contact-form" novalidate>
+                    <form id="contact-form" novalidate autocomplete="off">
                         <div class="field"><label for="nama">Nama lengkap</label><input type="text" id="nama" class="input" maxlength="80" placeholder="Nama Anda" required></div>
                         <div class="field"><label for="perusahaan">Nama perusahaan (opsional)</label><input type="text" id="perusahaan" class="input" maxlength="100" placeholder="PT / CV / Instansi"></div>
                         <div class="field">
@@ -717,7 +722,7 @@
             'use strict';
             if (window.top !== window.self) { try { window.top.location = window.self.location; } catch (e) {} }
 
-            const BAD_INPUT = /(<script|javascript:|data:|vbscript:|onerror=|onload=|onmouseover=|union\s+select|drop\s+table|<iframe|<object|<embed)/i;
+            const BAD_INPUT = /(<script|javascript:|data:|vbscript:|onerror=|onload=|onmouseover=|onfocus=|eval\(|document\.cookie|union\s+select|drop\s+table|<iframe|<object|<embed)/i;
             const clean = v => String(v || '').replace(/[\u0000-\u001F\u007F-\u009F\u200B-\u200D\uFEFF<>]/g, '').trim();
 
             document.addEventListener('contextmenu', e => e.preventDefault());
@@ -729,7 +734,8 @@
 
             const WA_PHONE = '628139171191';
             const WA_TEXT = 'Halo Admin PT. Pancasona Mitra Kerja, saya ingin konsultasi mengenai layanan outsourcing & recruitment.';
-            const ALLOWED_IMG = /^(foto[1-7]\.jpg|logo\.png)$/i;
+            const ALLOWED_IMG = Object.freeze(/^(foto[1-7]\.jpg|logo\.png)$/i);
+            let lastSubmitAt = 0;
 
             const buildSafeWAUrl = msg => {
                 const safeMsg = clean(msg || WA_TEXT).slice(0, 800);
@@ -821,6 +827,10 @@
 
             document.getElementById('contact-form').addEventListener('submit', e => {
                 e.preventDefault();
+                const now = Date.now();
+                if (now - lastSubmitAt < 5000) {
+                    return showToast('Tunggu sebentar', 'Mohon jeda beberapa detik sebelum mengirim pesan lagi.');
+                }
                 const namaRaw = document.getElementById('nama').value;
                 const ptRaw = document.getElementById('perusahaan').value;
                 const msgRaw = document.getElementById('pesan').value;
@@ -832,6 +842,7 @@
                 const lay = clean(document.getElementById('layanan-select').value);
                 const msg = clean(msgRaw);
                 if (!nama || !msg) return showToast('Data belum lengkap', 'Nama lengkap dan detail kebutuhan wajib diisi.');
+                lastSubmitAt = now;
                 openWA(['Halo Admin PT. Pancasona Mitra Kerja, saya ingin konsultasi:', `- Nama: ${nama}`, pt ? `- Perusahaan: ${pt}` : null, `- Layanan: ${lay}`, `- Detail: ${msg}`].filter(Boolean).join('\n'));
             });
 
