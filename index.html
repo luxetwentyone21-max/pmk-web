@@ -70,12 +70,10 @@
             line-height: 1.68;
             width: 100%; max-width: 100%; overflow-x: clip;
             -webkit-font-smoothing: antialiased;
-            -webkit-user-select: none; user-select: none;
             background-image:
                 radial-gradient(ellipse 80% 55% at 85% 4%, rgba(92, 200, 230, 0.10), transparent 60%),
                 radial-gradient(ellipse 65% 45% at 15% 16%, rgba(212, 168, 79, 0.11), transparent 58%);
         }
-        input, textarea, select { -webkit-user-select: text; user-select: text; }
         img, svg { display: block; max-width: 100%; }
         a { color: inherit; text-decoration: none; }
         button, input, select, textarea { font-family: inherit; color: inherit; }
@@ -317,7 +315,7 @@
             </nav>
             <div class="nav-actions">
                 <a href="https://wa.me/628139171191" target="_blank" rel="noopener noreferrer" data-wa-link="true" data-wa-message="Halo Admin PT. Pancasona Mitra Kerja, saya ingin konsultasi gratis mengenai layanan outsourcing & recruitment." class="btn btn-gold btn-sm desktop-cta">Konsultasi gratis</a>
-                <button type="button" class="burger" id="burger" aria-label="Buka Menu">
+                <button type="button" class="burger" id="burger" aria-label="Buka Menu" aria-expanded="false" aria-controls="drawer">
                     <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
                 </button>
             </div>
@@ -515,9 +513,9 @@
                     <div class="meta-row"><small>Direktur utama</small><strong>Seppim Harianto</strong></div>
                 </div>
                 <div class="reveal-el">
-                    <div class="acc-item open"><button type="button" class="acc-btn"><span>Undang-Undang Ketenagakerjaan &amp; Cipta Kerja</span><span>+</span></button><div class="acc-body">UU No. 13 Tahun 2003, UU No. 11 Tahun 2020, serta PP No. 35 Tahun 2021 tentang PKWT, Alih Daya, Waktu Kerja, dan PHK.</div></div>
-                    <div class="acc-item"><button type="button" class="acc-btn"><span>Penempatan Tenaga Kerja &amp; Sistem Antar Kerja</span><span>+</span></button><div class="acc-body">Kepmenaker No. KEP.203/MEN/1999 dan KEP.207/MEN/1990 tentang penempatan serta sistem antar kerja.</div></div>
-                    <div class="acc-item"><button type="button" class="acc-btn"><span>Jaminan Sosial, Upah &amp; THR</span><span>+</span></button><div class="acc-body">UU No. 3 Tahun 1992, PP No. 8 Tahun 1981, Permenaker No. 04/MEN/1994, dan ketentuan UMK/UMP daerah.</div></div>
+                    <div class="acc-item open"><button type="button" class="acc-btn" aria-expanded="true"><span>Undang-Undang Ketenagakerjaan &amp; Cipta Kerja</span><span>+</span></button><div class="acc-body">UU No. 13 Tahun 2003, UU No. 11 Tahun 2020, serta PP No. 35 Tahun 2021 tentang PKWT, Alih Daya, Waktu Kerja, dan PHK.</div></div>
+                    <div class="acc-item"><button type="button" class="acc-btn" aria-expanded="false"><span>Penempatan Tenaga Kerja &amp; Sistem Antar Kerja</span><span>+</span></button><div class="acc-body">Kepmenaker No. KEP.203/MEN/1999 dan KEP.207/MEN/1990 tentang penempatan serta sistem antar kerja.</div></div>
+                    <div class="acc-item"><button type="button" class="acc-btn" aria-expanded="false"><span>Jaminan Sosial, Upah &amp; THR</span><span>+</span></button><div class="acc-body">UU No. 3 Tahun 1992, PP No. 8 Tahun 1981, Permenaker No. 04/MEN/1994, dan ketentuan UMK/UMP daerah.</div></div>
                 </div>
             </div>
         </div>
@@ -591,7 +589,7 @@
                 <div><h4>Navigasi</h4><ul><li><a href="#tentang">Tentang</a></li><li><a href="#keunggulan">Keunggulan</a></li><li><a href="#layanan">Layanan</a></li><li><a href="#galeri">Galeri</a></li><li><a href="#legalitas">Legalitas</a></li></ul></div>
                 <div><h4>Kontak</h4><ul><li><a href="https://share.google/W4xj8FPZXp2TAlQ0T" target="_blank" rel="noopener noreferrer">Graha Saptoraya Blok F/11, Pakis, Malang</a></li><li>+62 813-9171-191</li><li>ptpancasonamitrakerja@gmail.com</li></ul></div>
             </div>
-            <div class="footer-bottom"><span>&copy; 2026 PT. Pancasona Mitra Kerja. Seluruh hak cipta dilindungi.</span><span>Malang, Jawa Timur</span></div>
+            <div class="footer-bottom"><span>&copy; 2026 PT. Pancasona Mitra Kerja. Seluruh hak cipta dilindungi.</span><span>Malang, Jawa Timur &bull; Luxe Digital Studio</span></div>
         </div>
     </footer>
 
@@ -613,61 +611,131 @@
             const BAD_INPUT = /(<script|javascript:|data:|vbscript:|onerror=|onload=|onmouseover=|onfocus=|eval\(|document\.cookie|union\s+select|drop\s+table|<iframe|<object|<embed)/i;
             const clean = v => String(v || '').replace(/[\u0000-\u001F\u007F-\u009F\u200B-\u200D\uFEFF<>]/g, '').trim();
 
-            document.addEventListener('contextmenu', e => e.preventDefault());
-            document.addEventListener('copy', e => { const t = (e.target && e.target.tagName || '').toLowerCase(); if (t !== 'input' && t !== 'textarea') e.preventDefault(); });
-            document.addEventListener('dragstart', e => e.preventDefault());
-
             const WA_PHONE = '628139171191';
             const WA_TEXT = 'Halo Admin PT. Pancasona Mitra Kerja, saya ingin konsultasi mengenai layanan outsourcing & recruitment.';
             const ALLOWED_IMG = Object.freeze(/^(foto[1-7]\.jpg|logo\.png)$/i);
             let lastSubmitAt = 0;
 
-            const buildSafeWAUrl = msg => { const u = new URL(`https://wa.me/${WA_PHONE}`); u.searchParams.set('text', clean(msg || WA_TEXT).slice(0, 800)); return u.toString(); };
+            const buildSafeWAUrl = msg => {
+                const u = new URL(`https://wa.me/${WA_PHONE}`);
+                u.searchParams.set('text', clean(msg || WA_TEXT).slice(0, 800));
+                return u.toString();
+            };
+
             const toast = document.getElementById('toast');
             const showToast = (title, text) => {
                 document.getElementById('toast-title').textContent = clean(title);
                 document.getElementById('toast-text').textContent = clean(text);
                 toast.classList.add('show');
-                clearTimeout(showToast._t); showToast._t = setTimeout(() => toast.classList.remove('show'), 7500);
+                clearTimeout(showToast._t);
+                showToast._t = setTimeout(() => toast.classList.remove('show'), 7500);
             };
             document.getElementById('close-toast').addEventListener('click', () => toast.classList.remove('show'));
-            document.getElementById('copy-wa').addEventListener('click', () => {
+
+            document.getElementById('copy-wa').addEventListener('click', async () => {
                 const num = '+62 813-9171-191';
-                if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(num).then(() => showToast('Tersalin', `Nomor ${num} siap ditempel.`)).catch(() => showToast('Nomor Admin', num)); return; }
-                try { const ta = document.createElement('textarea'); ta.value = num; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); showToast('Tersalin', `Nomor ${num} siap ditempel.`); } catch (e) { showToast('Nomor Admin', num); }
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    try {
+                        await navigator.clipboard.writeText(num);
+                        showToast('Tersalin', `Nomor ${num} siap ditempel.`);
+                        return;
+                    } catch (e) {}
+                }
+                showToast('Nomor Admin', `Salin manual nomor ${num}.`);
             });
-            const openWA = msg => { let win = null; try { win = window.open(buildSafeWAUrl(msg), '_blank', 'noopener,noreferrer'); } catch (e) {} if (!win) showToast('Preview membatasi tautan', 'Salin nomor admin di bawah untuk membuka WhatsApp.'); };
+
+            const openWA = msg => {
+                let win = null;
+                try { win = window.open(buildSafeWAUrl(msg), '_blank', 'noopener,noreferrer'); } catch (e) {}
+                if (!win) showToast('Popup diblokir', 'Salin nomor admin +62 813-9171-191 untuk membuka WhatsApp.');
+            };
 
             const floatBtn = document.getElementById('wa-float');
             floatBtn.href = buildSafeWAUrl(WA_TEXT);
             floatBtn.addEventListener('click', e => { e.preventDefault(); openWA(WA_TEXT); });
-            document.querySelectorAll('[data-wa-link="true"]').forEach(el => { const msg = el.getAttribute('data-wa-message') || WA_TEXT; el.href = buildSafeWAUrl(msg); el.addEventListener('click', e => { e.preventDefault(); openWA(msg); }); });
+            document.querySelectorAll('[data-wa-link="true"]').forEach(el => {
+                const msg = el.getAttribute('data-wa-message') || WA_TEXT;
+                el.href = buildSafeWAUrl(msg);
+                el.addEventListener('click', e => { e.preventDefault(); openWA(msg); });
+            });
 
-            const burger = document.getElementById('burger'); const drawer = document.getElementById('drawer');
-            burger.addEventListener('click', () => drawer.classList.toggle('open'));
-            drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('open')));
+            const burger = document.getElementById('burger');
+            const drawer = document.getElementById('drawer');
+            burger.addEventListener('click', () => {
+                const isOpen = drawer.classList.toggle('open');
+                burger.setAttribute('aria-expanded', String(isOpen));
+            });
+            drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+                drawer.classList.remove('open');
+                burger.setAttribute('aria-expanded', 'false');
+            }));
 
-            const sPills = document.querySelectorAll('.pill:not(.g-pill)'); const rCards = document.querySelectorAll('.role-card');
-            sPills.forEach(b => b.addEventListener('click', () => { sPills.forEach(x => x.classList.remove('active')); b.classList.add('active'); const f = b.dataset.filter; rCards.forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.category !== f)); }));
-            const gPills = document.querySelectorAll('.g-pill'); const lCards = document.querySelectorAll('.look-card');
-            gPills.forEach(b => b.addEventListener('click', () => { gPills.forEach(x => x.classList.remove('active')); b.classList.add('active'); const f = b.dataset.gfilter; lCards.forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.gcat !== f)); }));
+            const sPills = document.querySelectorAll('.pill:not(.g-pill)');
+            const rCards = document.querySelectorAll('.role-card');
+            sPills.forEach(b => b.addEventListener('click', () => {
+                sPills.forEach(x => x.classList.remove('active'));
+                b.classList.add('active');
+                const f = b.dataset.filter;
+                rCards.forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.category !== f));
+            }));
 
-            const lb = document.getElementById('lightbox'); const lbImg = document.getElementById('lightbox-img'); const lbTitle = document.getElementById('lightbox-title');
-            lCards.forEach(c => c.addEventListener('click', () => { const src = c.dataset.src || ''; if (!ALLOWED_IMG.test(src)) return; lbImg.src = src; lbImg.alt = clean(c.dataset.title); lbTitle.textContent = clean(c.dataset.title); lb.classList.add('open'); }));
-            document.getElementById('lightbox-x').addEventListener('click', () => { lb.classList.remove('open'); lbImg.src = ''; });
-            lb.addEventListener('click', e => { if (e.target === lb) { lb.classList.remove('open'); lbImg.src = ''; } });
+            const gPills = document.querySelectorAll('.g-pill');
+            const lCards = document.querySelectorAll('.look-card');
+            gPills.forEach(b => b.addEventListener('click', () => {
+                gPills.forEach(x => x.classList.remove('active'));
+                b.classList.add('active');
+                const f = b.dataset.gfilter;
+                lCards.forEach(c => c.classList.toggle('hidden', f !== 'all' && c.dataset.gcat !== f));
+            }));
 
-            const tabs = document.querySelectorAll('.tab'); const panels = document.querySelectorAll('.panel');
-            tabs.forEach(t => t.addEventListener('click', () => { tabs.forEach(x => x.classList.remove('active')); panels.forEach(x => x.classList.remove('active')); t.classList.add('active'); document.getElementById('panel-' + t.dataset.tab).classList.add('active'); }));
-            document.querySelectorAll('.acc-btn').forEach(btn => btn.addEventListener('click', () => btn.closest('.acc-item').classList.toggle('open')));
+            const lb = document.getElementById('lightbox');
+            const lbImg = document.getElementById('lightbox-img');
+            const lbTitle = document.getElementById('lightbox-title');
+            const closeLightbox = () => { lb.classList.remove('open'); lbImg.src = ''; };
+            lCards.forEach(c => c.addEventListener('click', () => {
+                const src = c.dataset.src || '';
+                if (!ALLOWED_IMG.test(src)) return;
+                lbImg.src = src;
+                lbImg.alt = clean(c.dataset.title);
+                lbTitle.textContent = clean(c.dataset.title);
+                lb.classList.add('open');
+            }));
+            document.getElementById('lightbox-x').addEventListener('click', closeLightbox);
+            lb.addEventListener('click', e => { if (e.target === lb) closeLightbox(); });
+            document.addEventListener('keydown', e => {
+                if (e.key === 'Escape') {
+                    closeLightbox();
+                    toast.classList.remove('show');
+                }
+            });
+
+            const tabs = document.querySelectorAll('.tab');
+            const panels = document.querySelectorAll('.panel');
+            tabs.forEach(t => t.addEventListener('click', () => {
+                tabs.forEach(x => x.classList.remove('active'));
+                panels.forEach(x => x.classList.remove('active'));
+                t.classList.add('active');
+                document.getElementById('panel-' + t.dataset.tab).classList.add('active');
+            }));
+
+            document.querySelectorAll('.acc-btn').forEach(btn => btn.addEventListener('click', () => {
+                const item = btn.closest('.acc-item');
+                const isOpen = item.classList.toggle('open');
+                btn.setAttribute('aria-expanded', String(isOpen));
+            }));
 
             document.getElementById('contact-form').addEventListener('submit', e => {
                 e.preventDefault();
                 const now = Date.now();
                 if (now - lastSubmitAt < 5000) return showToast('Tunggu sebentar', 'Mohon jeda beberapa detik sebelum mengirim pesan lagi.');
-                const namaRaw = document.getElementById('nama').value; const ptRaw = document.getElementById('perusahaan').value; const msgRaw = document.getElementById('pesan').value;
+                const namaRaw = document.getElementById('nama').value;
+                const ptRaw = document.getElementById('perusahaan').value;
+                const msgRaw = document.getElementById('pesan').value;
                 if (BAD_INPUT.test([namaRaw, ptRaw, msgRaw].join(' '))) return showToast('Input ditolak', 'Karakter tidak diizinkan terdeteksi pada formulir.');
-                const nama = clean(namaRaw); const pt = clean(ptRaw); const lay = clean(document.getElementById('layanan-select').value); const msg = clean(msgRaw);
+                const nama = clean(namaRaw);
+                const pt = clean(ptRaw);
+                const lay = clean(document.getElementById('layanan-select').value);
+                const msg = clean(msgRaw);
                 if (!nama || !msg) return showToast('Data belum lengkap', 'Nama lengkap dan detail kebutuhan wajib diisi.');
                 lastSubmitAt = now;
                 openWA(['Halo Admin PT. Pancasona Mitra Kerja, saya ingin konsultasi:', `- Nama: ${nama}`, pt ? `- Perusahaan: ${pt}` : null, `- Layanan: ${lay}`, `- Detail: ${msg}`].filter(Boolean).join('\n'));
@@ -677,13 +745,30 @@
                 if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
                 gsap.registerPlugin(ScrollTrigger);
                 document.querySelectorAll('.split-words').forEach(h => {
-                    const words = h.textContent.trim().split(/\s+/); const frag = document.createDocumentFragment();
-                    words.forEach(w => { const wrap = document.createElement('span'); wrap.className = 'word-wrap'; const inr = document.createElement('span'); inr.className = 'word-inner'; inr.textContent = w; wrap.appendChild(inr); frag.appendChild(wrap); });
+                    const words = h.textContent.trim().split(/\s+/);
+                    const frag = document.createDocumentFragment();
+                    words.forEach(w => {
+                        const wrap = document.createElement('span');
+                        wrap.className = 'word-wrap';
+                        const inr = document.createElement('span');
+                        inr.className = 'word-inner';
+                        inr.textContent = w;
+                        wrap.appendChild(inr);
+                        frag.appendChild(wrap);
+                    });
                     h.replaceChildren(frag);
                     const isHero = !!h.closest('#beranda');
-                    gsap.from(h.querySelectorAll('.word-inner'), { yPercent: 105, opacity: 0, duration: 0.65, stagger: 0.045, ease: 'power3.out', scrollTrigger: isHero ? undefined : { trigger: h, start: 'top 86%', once: true } });
+                    gsap.from(h.querySelectorAll('.word-inner'), {
+                        yPercent: 105, opacity: 0, duration: 0.65, stagger: 0.045, ease: 'power3.out',
+                        scrollTrigger: isHero ? undefined : { trigger: h, start: 'top 86%', once: true }
+                    });
                 });
-                gsap.utils.toArray('.reveal-el').forEach(el => { gsap.from(el, { y: 20, opacity: 0, duration: 0.58, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true } }); });
+                gsap.utils.toArray('.reveal-el').forEach(el => {
+                    gsap.from(el, {
+                        y: 20, opacity: 0, duration: 0.58, ease: 'power2.out',
+                        scrollTrigger: { trigger: el, start: 'top 88%', once: true }
+                    });
+                });
             });
         })();
     </script>
